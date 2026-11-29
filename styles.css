@@ -1,0 +1,334 @@
+/* ==========================================================================
+   Brenda Sue Goza case file — shared stylesheet
+   Design: institutional document, not a blog. Grayscale plus ONE muted
+   accent colour. No gradients, no bright buttons, no decorative icons.
+   --------------------------------------------------------------------------
+   HOW TO TWEAK (non-designer notes)
+   - Accent colour: change --accent below. Everything coloured (links,
+     rules, badges, callout borders) follows it automatically.
+   - Fonts: --font-serif / --font-sans are system fallback chains only;
+     no webfonts are loaded, so the pages work offline and in print.
+   - Column width: change --measure (68ch is the readability cap for
+     prose) and --col-max (760px caps the whole content column).
+   - Spacing: --s1..--s6 are the 4px/8px scale (8, 16, 24, 32, 48, 64).
+     Use them instead of inventing new pixel values.
+   ========================================================================== */
+
+:root {
+  /* Palette — off-white paper, near-black ink, one muted accent */
+  --paper: #fafaf8;          /* page background: off-white, never pure white */
+  --ink: #1a1a1a;            /* body text: near-black, never pure black */
+  --muted: #555550;          /* secondary text (captions, footer) */
+  --rule: #e5e5e0;           /* hairline rules: table rows, header rule */
+  --zebra: #f5f5f2;          /* alternate table rows */
+  --code-bg: #f0f0ec;        /* inline-code background for IDs/numbers */
+  --accent: #2c3e50;         /* THE accent: deep slate blue. Used sparingly:
+                               links, section badges, callout borders, top bar */
+  --accent-tint: #eef1f3;    /* pale tint of the accent, callout background */
+  --accent-ink: #2c3e50;     /* text on the accent tint (same hue, AA-safe) */
+
+  /* Type scale (rem) — h1 2.5, h2 1.75, h3 1.25, body 1.0625, small 0.875 */
+  --font-serif: Georgia, 'Charter', 'Source Serif Pro', serif;
+  --font-sans: Inter, 'Public Sans', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Consolas, monospace;
+  --size-body: 1.0625rem;
+  --size-small: 0.875rem;
+
+  /* Layout */
+  --measure: 68ch;           /* prose line-length cap */
+  --col-max: 760px;          /* content column cap */
+  --toc-width: 200px;        /* sticky table-of-contents column */
+
+  /* Spacing scale (4px/8px): 8, 16, 24, 32, 48, 64, 96 */
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 32px;
+  --s5: 48px;
+  --s6: 64px;
+  --s7: 96px;
+}
+
+/* --- Base ---------------------------------------------------------------- */
+* { box-sizing: border-box; }
+html { font-size: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: var(--size-body)/1.6 var(--font-serif);
+}
+/* Thin accent bar across the very top of every page. */
+body::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: var(--accent);
+}
+p { margin: 0 0 var(--s2); max-width: var(--measure); }
+ul, ol { margin: 0 0 var(--s2); padding-left: var(--s3); max-width: var(--measure); }
+/* Custom bullets: en-dash markers, not default dots. */
+ul { list-style: none; }
+ul li { position: relative; margin: 0 0 var(--s1); }
+ul li::before {
+  content: "–";
+  position: absolute;
+  left: calc(var(--s3) * -1);
+  color: var(--accent);
+}
+img { display: block; max-width: 100%; height: auto; }
+
+/* --- Links: accent colour, underline on hover, no visited-purple -------- */
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:visited { color: var(--accent); }
+/* Visible keyboard focus on every link. */
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* --- Header block -------------------------------------------------------- */
+.site-header {
+  max-width: var(--col-max);
+  margin: 0 auto;
+  padding: var(--s5) var(--s2) var(--s3);
+}
+/* Case number + jurisdiction, small caps / monospace, top-left. */
+.case-kicker {
+  margin: 0 0 var(--s2);
+  font: 0.8125rem/1.5 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.site-header h1 {
+  margin: 0 0 var(--s1);
+  font: normal 2.5rem/1.15 var(--font-serif);
+  text-align: left;
+}
+.status-line {
+  margin: 0 0 var(--s1);
+  font-size: 1.125rem;
+}
+.verified-line {
+  margin: 0;
+  font: 0.875rem/1.5 var(--font-sans);
+  color: var(--accent-ink);
+  border-left: 3px solid var(--accent);
+  background: var(--accent-tint);
+  padding: var(--s1) var(--s2);
+  max-width: var(--measure);
+}
+/* 1px rule separating header from content. */
+.header-rule {
+  border: 0;
+  border-top: 1px solid var(--ink);
+  max-width: var(--col-max);
+  margin: 0 auto;
+}
+
+/* --- Top navigation ------------------------------------------------------ */
+.site-nav {
+  max-width: var(--col-max);
+  margin: 0 auto;
+  padding: var(--s1) var(--s2);
+  font: 0.875rem/1.9 var(--font-sans);
+}
+.site-nav a { margin-right: var(--s3); }
+
+/* --- Layout: content column + sticky TOC --------------------------------- */
+.layout {
+  max-width: var(--col-max);
+  margin: 0 auto;
+  padding: var(--s3) var(--s2) var(--s6);
+}
+.has-toc .layout {
+  /* Room for the sticky TOC on wide screens; TOC is positioned in the
+     left margin, content column stays centred at --col-max. */
+  max-width: calc(var(--col-max) + var(--toc-width) + var(--s5));
+  display: grid;
+  grid-template-columns: var(--toc-width) minmax(0, var(--col-max));
+  gap: var(--s5);
+}
+.has-toc main { min-width: 0; }
+
+/* Sticky left sidebar table of contents (case file only). */
+.toc {
+  position: sticky;
+  top: var(--s3);
+  align-self: start;
+  font: 0.875rem/1.5 var(--font-sans);
+  padding-top: var(--s6);
+}
+.toc p {
+  margin: 0 0 var(--s1);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.toc ul { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 0 0 4px; }
+.toc li::before { content: none; }
+.toc a { display: block; padding: 2px 0; }
+
+/* --- Sections ------------------------------------------------------------ */
+main section { margin-top: var(--s6); }
+main section:first-child { margin-top: 0; }
+h2 {
+  font: 700 1.75rem/1.25 var(--font-sans);
+  margin: 0 0 var(--s2);
+  padding-bottom: var(--s1);
+  border-bottom: 1px solid var(--rule);
+  max-width: var(--measure);
+}
+h3 {
+  font: 700 1.25rem/1.3 var(--font-sans);
+  margin: var(--s4) 0 var(--s1);
+  max-width: var(--measure);
+}
+/* §-number as a small monospace badge in the accent colour. */
+.sec-badge {
+  display: inline-block;
+  font: 700 0.8125rem/1 var(--font-mono);
+  color: #fff;
+  background: var(--accent);
+  border-radius: 2px;
+  padding: 4px 6px;
+  margin-right: var(--s1);
+  vertical-align: 0.15em;
+}
+
+/* --- Record IDs, case numbers, phones, URLs, §-labels: monospace -------- */
+code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background: var(--code-bg);
+  border-radius: 2px;
+  padding: 1px 4px;
+}
+
+/* --- Comparison table: horizontal rules only, no heavy borders ---------- */
+.table-wrap { overflow-x: auto; margin: 0 0 var(--s3); }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 0.875rem/1.5 var(--font-sans);
+  margin: 0;
+}
+caption {
+  text-align: left;
+  font: 700 0.875rem/1.5 var(--font-sans);
+  padding-bottom: var(--s1);
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px var(--s1);
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+}
+thead th {
+  border-bottom: 1px solid var(--ink);
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+}
+tbody tr:nth-child(even) { background: var(--zebra); }
+th[scope="row"] { font-weight: 700; white-space: nowrap; }
+
+/* --- Callouts: key correction + scope statements -------------------------
+   Left border 3px accent, light tinted background. Visually distinct
+   from body text, same treatment for both callout kinds. */
+.callout {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-tint);
+  padding: var(--s2);
+  margin: 0 0 var(--s3);
+  max-width: var(--measure);
+}
+.callout p { margin: 0 0 var(--s1); }
+.callout p:last-child { margin-bottom: 0; }
+.callout strong { font-family: var(--font-sans); }
+
+/* --- Verbatim source text: italic, indented, left rule ------------------- */
+blockquote {
+  margin: 0 0 var(--s3);
+  padding-left: var(--s3);
+  border-left: 3px solid var(--accent);
+  font-style: italic;
+  max-width: var(--measure);
+}
+blockquote p { margin: 0; }
+
+/* --- Definition-style lists ("what the record does NOT show") ----------- */
+dl { margin: 0 0 var(--s3); max-width: var(--measure); }
+dl div { margin-bottom: var(--s1); }
+dt { font-weight: 700; font-family: var(--font-sans); }
+dd { margin: 0 0 0 var(--s2); }
+
+/* --- Figures: explicit dimensions in HTML prevent layout shift ---------- */
+figure { margin: 0 0 var(--s3); max-width: var(--measure); }
+figure img { border: 1px solid var(--rule); }
+figcaption {
+  font: 0.875rem/1.5 var(--font-sans);
+  color: var(--muted);
+  margin-top: var(--s1);
+}
+
+/* --- Footer -------------------------------------------------------------- */
+.site-footer {
+  max-width: var(--col-max);
+  margin: 0 auto;
+  padding: var(--s4) var(--s2) var(--s6);
+  border-top: 1px solid var(--ink);
+  font: 0.875rem/1.5 var(--font-sans);
+  color: var(--muted);
+}
+.site-footer p { margin: 0 0 var(--s1); max-width: none; }
+
+/* --- Responsive: TOC collapses under ~900px ------------------------------ */
+@media (max-width: 900px) {
+  .has-toc .layout {
+    display: block;
+    max-width: var(--col-max);
+  }
+  /* TOC becomes a top disclosure instead of a sidebar. */
+  .toc {
+    position: static;
+    padding: var(--s2);
+    margin-bottom: var(--s3);
+    border: 1px solid var(--rule);
+    background: var(--zebra);
+  }
+  .toc ul { columns: 2; }
+}
+
+/* --- Small screens -------------------------------------------------------- */
+@media (max-width: 600px) {
+  .site-header h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  .site-header, .site-nav, .layout, .site-footer { padding-left: var(--s2); padding-right: var(--s2); }
+  table { min-width: 560px; }
+  .toc ul { columns: 1; }
+}
+
+/* --- Print: clean document, no sidebar, no backgrounds, URLs shown ------ */
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  body::before { display: none; }
+  .toc, .site-nav { display: none; }
+  .has-toc .layout { display: block; max-width: none; }
+  .callout, .verified-line { background: none; border-left-color: #000; }
+  tbody tr:nth-child(even) { background: none; }
+  thead th { background: #fff; }
+  a { color: #000; text-decoration: none; }
+  /* Append URLs after links so the printed page stays useful. */
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  main section { margin-top: 24pt; }
+  h2 { break-after: avoid; }
+  table, figure { break-inside: avoid; }
+}
