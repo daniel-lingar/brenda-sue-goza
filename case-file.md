@@ -5,7 +5,7 @@
 
 **Scope.** This file is the public case record for Brenda Sue Goza and her infant son Christopher Adam Goza, both missing from Clarksville, Arkansas, since 7 December 1975. It is built only from what has been verified in the public record.
 
-**What is withheld, and why.** No record in NamUs, the Charley Project, Doe Network, or the state missing-persons records names a husband or partner, the father of the child, other children, parents, siblings, or any family member. Family research is therefore kept out of this public edition entirely until a primary record establishes a link. Do not add family names to this file from forum posts, data-broker listings, or family trees.
+**What is withheld, and why.** No record in NamUs, the Charley Project, Doe Network, or the state missing-persons records names a husband or partner, the father of the child, other children, parents, siblings, or any family member. Family research is therefore kept in its own clearly labelled section (§7) as unverified material, not case-record fact. Nothing in §7 is stated as proven.
 
 **Evidence rule.** NamUs, the state record (Arkansas Never Forgotten), Doe Network, and the Charley Project are kept separate by source. A claim is stated as fact only when the source named for it actually says it. Conflicts are shown, not settled by picking one.
 
@@ -132,13 +132,71 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 
 ---
 
-## §7 — Open questions / next steps
+## §7 — UNVERIFIED family material — separate from the case record
+
+*Everything in this section is secondary information only. It does not appear in NamUs, Charley Project, Doe Network, or the state missing-person records. Nothing here is case-record fact. Do not move any of it into §§1–6 without a primary record.*
+
+### Gary Goza — candidate husband, NOT proven
+
+- Gary Goza is the son of Felix D. Goza Jr.: *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149, states "F.D. Goza, Jr., had three children, appellants David Goza, Gary Goza, and Sharon Wheeler."
+- Gary is the candidate for Brenda Sue Goza's husband, but **that marriage is NOT proven**: no marriage record, obituary, newspaper article, or case file links Gary to the missing Brenda.
+- A data-broker listing gives a Gary Goza born March 1956 in Clarksville; that is a data-broker record, not a verified marriage or identity record. Born March 1956, he would have been 19 in December 1975.
+- A data-broker listing links Gary to a "Brenda Lou Goza" born August 1957; that link is unresolved and must **NOT** be treated as the missing Brenda Sue Goza.
+- Claims that Gary later had Brenda legally declared dead so he could remarry are **unverified rumor**: no public record of a declaration of death or remarriage by Gary was found.
+- A forum poster also claimed a living Brenda L. Goza in Clarksville is not the same Brenda, although married to the same man the missing Brenda was married to; that is a forum claim, not a verified record.
+
+### Felix D. Goza Jr. — conditional candidate father-in-law — FIRST NAME NOW SETTLED AS FELIX
+
+- **First name settled 29 November 2026, from Arkansas Gravestones (read live): Felix D. Goza.** Oakland Memorial Cemetery, Johnson County, Arkansas — military marker (record #735459) and shared double stone (record #735462) both read "Felix D. Goza, Oct 26, 1929 – Oct 11, 1989," US Navy, Masonic emblem. The earlier "Franklin Dotson Jr." came only from the Grand Lodge of Arkansas Masonic Death Records index; **"Franklin" has no support anywhere else and is now contradicted by the stone itself — do not use Franklin.** The "D" middle initial is as the stone gives it; what D stands for (Dotson, from his father's name, is the obvious candidate) is not stated on the stone — do not expand it without a record.
+- **Death date corrected: 11 October 1989** (both stones), not 15 October 1989 as the compiled genealogy said. Birth 26 October 1929 matches the compilation.
+- Son of Felix Dotson Goza Sr., verified via the William Paul Goza obituary (Paul was born to Felix Dotson Goza Sr. and Dixie Williams Goza, and was preceded in death by siblings including F. D. Goza Jr.). Three children: David Goza, Gary Goza, Sharon Wheeler (2010 Ark. App. 149).
+- Johnson County Treasurer, documented **only** in 1982–83 in *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983); treasurer in 1975 is **NOT** verified.
+- He is the conditional candidate for Brenda's father-in-law: that holds **only if** Gary was Brenda's husband, which is unproven. No judgeship, no 32nd-degree / Scottish Rite source, and no building named after him was found. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
+- Burial: Oakland Memorial Cemetery, Johnson County.
+
+### Felix Dotson Goza Sr. — the judge, Gary's grandfather, NOT the father-in-law
+
+- Chancellor of the Fifteenth Chancery Circuit, 1955–1960; died in office in September 1960. Earlier: Hot Spring County Circuit Clerk 1925–26, County and Probate Judge, Hot Spring County Judge 1933–34.
+- **Death-date conflict, new 29 November 2026:** Arkansas Gravestones, Shadowlawn Cemetery, Hot Spring County — Felix Dotson Goza, military marker (record #418571), "MACHINIST'S MATE FIRST CLASS US Navy / World War I / December 30, 1889 – September 9, 1960," shared stone with Dixie, 1898–1981 (record #418569, same dates). Earlier research said he died 7 September 1960. The stone says 9 September. **Do not settle 7 vs 9 September 1960 yet.**
+- Father of Felix D. Goza Jr., therefore Gary Goza's grandfather, **not** Brenda's father-in-law; he died 15 years before Brenda's disappearance, in a different county. Do not conflate the judge (Felix Sr.) with the treasurer (Felix D. Goza Jr.) — two different men, two generations.
+- Do not conflate him with the Marysville Cemetery Felix Dotson Goza in Union County: that man is Felix "Dot" Goza, 1896–1979 (Arkansas Gravestones record #1296617: born 29 Dec 1896, died 5 Feb 1979, shared stone with Eva, married 27 Apr 1919), son of Eugene Edwin Goza, not the Chancellor who died in 1960.
+- Burial: Shadowlawn Cemetery, Hot Spring County.
+
+### Martha Ann Goza — buried with Felix D. Goza; wife link now gravestone-supported, marriage record still not retrieved
+
+- **Martha Ann Davidson Goza**, born 5 September 1931 in Malvern, died 26 July 2008 at her home in Clarksville, age 76, after a long battle with cancer. Arkansas Gravestones, Oakland Memorial Cemetery, Johnson County (record #735463): shared double stone with Felix D. Goza — "Felix / Oct 26 1929 – Oct 11 1989 / Martha / Sept 5 1931 – July 26 2008 / Daughter of James Homer and Esther Wallis Davidson," Masonic emblem. Her maiden name is **Davidson**, and her parents are **James Homer Davidson and Esther Wallis Davidson** — both new, from the stone.
+- A shared double stone with Felix is strong evidence she was his wife and Gary's mother — but it is still not a marriage record. Whether she was formally Felix D. Goza Jr.'s wife remains to be confirmed by a marriage record / full obituary; do not present the marriage itself as proven yet.
+- Do not merge her with Martha Ann Goza Everett of Houston, Mississippi (16 October 1937 – 8 January 2025, daughter of David Goza and Annie Lee Swallingsburg Goza, wife of John Mark Everett) — different people.
+- Burial: Oakland Memorial Cemetery.
+
+### Maiden name Gibson — lead only
+
+- A Websleuths poster claiming to be the husband's niece said the missing Brenda was her aunt by marriage and her maiden name was Gibson. The Websleuths thread is real and was read live 28 November 2026; the post does not name Gary. Post #18 says both things in the same post — the husband is the poster's uncle, and she married one of Brenda's cousins. Those are compatible, not contradictory.
+- Gibson-parent obituary lead: the Ann Posey Sears obituary is still the only Gibson-parent obituary naming a daughter "Brenda Goza" — son Gordon Gibson of Hartman, burial Kendall Cemetery. It is a lead for the maternal line only; it does not prove that daughter is the missing Brenda. No other Gibson-parent obituary naming a Brenda Goza turned up in the five counties searched.
+- Gibson Cemetery and Wheeler Cemetery both exist, but neither one connects to Brenda.
+
+### Property leads — undated data-broker records only
+
+- An undated FamilyTreeNow record links Gary Goza and Brenda Goza to 686 County Road 3520 (parcel 001-04959-001, 6 acres, about 1,700 sq ft, 1 bath, last sale listed $70,500 with no date given) and to 966 County Road 4418 (parcel 001-04062-004, 6.65 acres of vacant land, last sold in 2008 for $1,500). It proves **neither** ownership nor residence in any year, including 1975, and no deed, grantor, or grantee was retrieved for either parcel. No property parcels were found for Felix D. Goza Jr. or Felix Sr. in the same search (assessor roll was never searched — a negative search result only).
+
+### Marriage-record search — availability gap, not a negative finding
+
+- No Gibson–Goza license was found, and no free online index reaches 1972–75 for Johnson, Franklin, or Logan County — FamilySearch county marriages end in 1957, Ancestry marriage certificates end in 1972. Pope and Hot Spring are the only neighbouring counties with indexes reaching those years, and neither is name-searchable online; Pope has a film index, 1964–78, to browse.
+- Correct offices: marriage licenses live with the County Clerk, Michelle Frost, (479) 754-3967, 215 W. Main St., Clarksville. The Circuit Clerk, Monica King, (479) 754-2977, holds deeds and court records, not marriage licenses. (479) 754-2175 is the County Judge, Herman H. Houston, not a marriage-records number.
+- **Cleanest next step for the marriage record:** Arkansas Dept. of Health marriage coupons from 1917, searchable by bride name "Brenda Gibson" with no county needed, $10 a copy, ordered at ar.gov/vitalrecords or (866) 209-9482. A hit there gives county, date, and groom together.
+
+---
+
+## §8 — Open questions / next steps
 
 1. **Christopher's NamUs status.** He has a state record (86) but no NamUs MP number found. Check whether NamUs ever carried a separate Christopher entry under a different spelling, and whether the sheriff's file treats the two as one case or two.
 2. **Brenda's DOB / age.** Settle 18 vs 21 with a primary record, such as Brenda's birth certificate. Do not use a family-tree date as settled.
 3. **Sheriff's file.** Confirm A011-080 directly with the Johnson County Sheriff's Office (301 Porter Industrial Rd, (479) 754-2200) and ask whether the file names a reporter, a report date, or a residence address — none of which is in the public record.
-4. **Duplicate numbers.** Confirm with NamUs / the state whether MP10072, MP10215, and 22-00629 are legacy / aggregator duplicates of MP73810, so they stop being re-listed as if they were separate cases.
-5. **Newspapers.** Johnson County Graphic, December 1975 through spring 1976, via the Arkansas State Archives (free research requested 29 November 2026). The newspaper record is the best remaining chance of primary detail on the disappearance itself.
+4. **Gary–Brenda marriage.** ADH marriage coupons, bride "Brenda Gibson," $10 — the single check that would settle the husband question and, with it, the whole Felix D. Goza Jr. father-in-law chain.
+5. **Duplicate numbers.** Confirm with NamUs / the state whether MP10072, MP10215, and 22-00629 are legacy / aggregator duplicates of MP73810, so they stop being re-listed as if they were separate cases.
+6. **Property.** Assessor's parcel cards and sales history for 686 County Road 3520 and 966 County Road 4418, plus a Circuit Clerk grantor/grantee index search, 1970–2010 — only if the marriage link is first established; on their own the parcels prove nothing about 1975.
+7. **Martha Ann Goza.** Full 2008 obituary and any marriage record — to settle whether she was Felix D. Goza Jr.'s wife / Gary's mother.
+8. **Newspapers.** Johnson County Graphic, December 1975 through spring 1976, via the Arkansas State Archives (free research requested 29 November 2026). The newspaper record is the best remaining chance of primary detail on the disappearance itself.
 
 ---
 
@@ -151,5 +209,9 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 - The Charley Project, Brenda Sue Goza — https://charleyproject.org/case/brenda-sue-goza — last updated 24 July 2022.
 - Missing Persons Map, Brenda Sue Goza — https://missingpersonsmap.com/arkansas/case/brenda-sue-goza-namus-mp73810 — record last changed 2 Oct 2026.
 - CrimeWatchers, "BRENDA GOZA: Missing from Clarksville, AR - 7 Dec 1975 - Age 21" — https://www.crimewatchers.net/threads/brenda-goza-missing-from-clarksville-ar-7-dec-1975-age-21.1618/
+- *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149 (Gary, David Goza, Sharon Wheeler as F. D. Goza Jr.'s children).
+- *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983) (Felix D. Goza Jr. as Johnson County Treasurer, 1982–83 only).
+- Arkansas Gravestones — Felix D. Goza, military marker #735459 and shared stone #735462; Martha Ann Goza #735463; Felix Dotson Goza Sr. #418569 / #418571; Felix "Dot" Goza #1296617.
+- Websleuths thread for Brenda Goza — read live 28 Nov 2026 (forum claims only; see §7).
 
-*Public edition, 29 November 2026. Built from verified records only. No DOB, no Christopher NamUs number, and no family names are stated anywhere in this file, because no verified public record read so far establishes them.*
+*Public edition, 29 November 2026. Built from verified records only. Family material is in §7, labelled unverified. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*

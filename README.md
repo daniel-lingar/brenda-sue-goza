@@ -32,9 +32,9 @@ Most retellings say it is "unclear whether the son was ever located." That is wr
 - **Christopher's NamUs number:** none found. Do not invent one.
 - **Duplicate numbers** (MP10072, MP10215, 22-00629) look like legacy / aggregator duplicates of MP73810, not second cases.
 
-## What this file does not contain
+## Unverified family material
 
-No record in NamUs, the Charley Project, Doe Network, or the state records names a husband, partner, parent, sibling, or any family member. Family research is kept out of this public edition until a primary record establishes a link.
+Family research is in §7 of the case file, labelled unverified and kept separate from the case record. Gary Goza is named there only as a candidate husband — the marriage is not proven — and the "declared dead to remarry" claim is marked unverified rumor. Nothing in §7 is case-record fact.
 
 ## Tips
 
