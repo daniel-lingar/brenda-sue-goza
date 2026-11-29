@@ -14,14 +14,16 @@
      so the site still works offline (it just falls back to Georgia /
      system sans / system mono).
    - Column width: .wrap max-width (68rem) caps the whole page.
-   - Dark mode: the prefers-color-scheme:dark block below redefines the
-     same tokens; nothing else needs to change for dark mode.
+   - Light only, by design: the warm-paper look IS the page's identity,
+     so there is no dark theme. color-scheme: light (meta + :root) stops
+     phones in dark mode from inverting it to black.
    - Spacing: sections use margin-top 3.2rem; the 8/16/24/32/48/64px
      scale is used for paddings and gaps — use it instead of inventing
      new pixel values.
    ========================================================================== */
 
 :root {
+  color-scheme: light;
   /* Palette — warm paper, near-black ink, one oxblood accent */
   --bg: #f2f1ed;            /* page background: warm off-white paper */
   --surface: #fbfaf7;       /* cards, tables, callouts sit on this */
@@ -48,28 +50,8 @@
   --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
 }
 
-/* Dark mode: same tokens, dark values. The page declares
-   color-scheme: light dark so form controls follow too. */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #16140f;
-    --surface: #201d17;
-    --surface-2: #2a261e;
-    --ink: #ede7da;
-    --ink-soft: #c9c1b0;
-    --ink-faint: #9a917e;
-    --line: #3b362b;
-    --line-strong: #57503e;
-    --accent: #e08a80;
-    --accent-soft: #3a2320;
-    --gold: #d3af5e;
-    --gold-text: #d3af5e;
-    --gold-soft: #38301c;
-    --unknown: #a7b4c0;
-    --unknown-soft: #262d33;
-    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 28px rgba(0,0,0,.35);
-  }
-}
+/* No dark theme: this page is warm paper by design. Phones in dark
+   mode are held to the light palette by color-scheme: light above. */
 
 /* --- Base ---------------------------------------------------------------- */
 * { box-sizing: border-box; }
@@ -128,7 +110,45 @@ img { display: block; max-width: 100%; height: auto; }
 .site-nav a:hover { text-decoration: underline; }
 
 /* --- Hero ----------------------------------------------------------------- */
-.hero { padding: 2.2rem 0 1.6rem; position: relative; }
+/* Poster hero: the faces first, then the name. Centred, so the first
+   screen reads like a missing-persons poster, not a document header.
+   Caption trick: width:0 + min-width:100% keeps the caption from setting
+   the figure's width (Christopher's long caption ran ~726px and pushed
+   the second photo below the first). The figure sizes to its photo;
+   the caption wraps to that width. Same cause as the .photo-row cap. */
+.hero { padding: 2.2rem 0 1.6rem; position: relative; text-align: center; }
+.hero-photos {
+  display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center;
+  margin: 0 0 1.5rem;
+}
+.hero-photos figure {
+  margin: 0; background: var(--surface-2); border: 1px solid var(--line-strong);
+  padding: 8px 8px 6px; transform: rotate(-1.2deg); box-shadow: var(--shadow);
+}
+.hero-photos figure:nth-child(2) { transform: rotate(1.2deg); }
+.hero-photos img { display: block; height: 340px; width: auto; filter: contrast(1.03); }
+.hero-photos figcaption {
+  width: 0; min-width: 100%;
+  font-family: var(--mono); font-size: .66rem; line-height: 1.45;
+  color: var(--ink-soft); padding-top: 6px; text-align: left;
+}
+.hero .kicker {
+  font-family: var(--mono); font-size: .8rem; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  margin: 0 0 .5rem;
+}
+.hero .scroll-cue {
+  margin: 1.6rem 0 0;
+  font-family: var(--mono); font-size: .85rem; letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.hero .scroll-cue a { text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+@media (max-width: 699px) {
+  .hero-photos { gap: .7rem; flex-wrap: nowrap; }
+  .hero-photos figure { flex: 1 1 0; min-width: 0; padding: 6px 6px 5px; }
+  .hero-photos img { height: 190px; width: auto; max-width: 100%; }
+  .hero-photos figcaption { font-size: .6rem; }
+}
 .hero h1 {
   font-size: clamp(2.3rem, 6.5vw, 4.1rem);
   line-height: 1.04; font-weight: 900; margin: 0 0 .35rem; letter-spacing: -.01em;
@@ -136,7 +156,7 @@ img { display: block; max-width: 100%; height: auto; }
 .hero h1 .amp { font-weight: 400; font-style: italic; color: var(--ink-soft); }
 .hero .sub {
   font-size: clamp(1.08rem, 2.6vw, 1.35rem); color: var(--ink-soft);
-  max-width: 44rem; margin: 0;
+  max-width: 44rem; margin: 0 auto;
 }
 /* Compact hero (case file): smaller title, no stamp, no counter. */
 .hero.compact { padding-bottom: 1rem; }
@@ -161,7 +181,7 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* --- Elapsed counter (JS fills the numbers) ------------------------------- */
 .elapsed {
-  margin: 1.8rem 0 0; background: var(--surface); border: 1px solid var(--line);
+  margin: 1.8rem 0 0; text-align: left; background: var(--surface); border: 1px solid var(--line);
   box-shadow: var(--shadow); padding: 1.2rem 1.3rem;
   display: flex; flex-wrap: wrap; gap: 1.2rem 2.4rem; align-items: center;
 }
@@ -401,7 +421,6 @@ td p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
   font-family: var(--mono); font-size: .68rem; font-weight: 600;
   letter-spacing: .07em; text-transform: uppercase; color: #4c7a45;
 }
-@media (prefers-color-scheme: dark) { .sources .verified { color: #9cc493; } }
 
 /* --- Layout: content column + sticky TOC (case file only) ----------------- */
 .layout {
