@@ -1,7 +1,7 @@
 # Brenda Sue Goza — Case File
 ## Missing persons, Johnson County, Arkansas — Case A011-080
 ### Built from verified records only · 29 November 2026
-### Public edition — family research withheld
+### Public edition — family material labelled unverified (§7)
 
 **Scope.** This file is the public case record for Brenda Sue Goza and her infant son Christopher Adam Goza, both missing from Clarksville, Arkansas, since 7 December 1975. It is built only from what has been verified in the public record.
 
