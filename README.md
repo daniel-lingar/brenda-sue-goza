@@ -4,6 +4,10 @@ Brenda Sue Goza, 18, and her infant son Christopher Adam Goza disappeared from t
 
 This repository is the public case file, built from verified records only. See [the full case file](case-file.md).
 
+![Brenda Sue Goza, circa 1975](images/brenda-goza-c1975.png)
+
+*Brenda Sue Goza, circa 1975. Photo: The Charley Project.*
+
 ## At a glance
 
 | | Brenda Sue Goza | Christopher Adam Goza |

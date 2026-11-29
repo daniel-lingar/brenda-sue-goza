@@ -31,6 +31,10 @@
 
 **Tips:** Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 72830, (479) 754-2200. The Doe Network / older NamUs listings also give (479) 754-7810 and "SVU Det. Jennifer McLemore" — current assignment unconfirmed; use the main sheriff's number first. Sheriff transition, 2026: Tom Hughes resigned May 2026; Grant Nicely is interim sheriff through 31 December 2026; Gaston Griggs was elected 3 November 2026, to be sworn in 1 January 2027.
 
+![Brenda Sue Goza, circa 1975](images/brenda-goza-c1975.png)
+
+*Brenda Sue Goza, circa 1975. Photo: The Charley Project.*
+
 ---
 
 ## §2 — Verified from NamUs, direct read 29 November 2026
@@ -78,7 +82,7 @@ No Christopher Goza appears in these results. That is a NamUs-search result only
 
 - Christopher Adam Goza, infant son of Brenda Sue Goza, disappeared with her on 7 December 1975. He is **still listed missing under his own separate open record** — this is the central correction to retellings that say only "it is unclear whether the son was ever located."
 - **His record:** Arkansas Never Forgotten, **record 86**, same date, same agency, same sheriff's case number **A011080** (no hyphen), checked live on the Arkansas Never Forgotten site on 28 November 2026. That site is JavaScript-rendered and frequently blocks or fails to load for external fetches; a failed load is not evidence against the record.
-- **His description (state record):** male infant, white, about 1 year old, 2'8", 25 lb. Eyes unknown; hair unknown or completely bald (NCIC wording). Current age listed: 52, implying birth c. 1974. State-record photo described as an infant in a red/white striped outfit, held by a partially visible adult. No usable image URL was found in the November 2026 research.
+- **His description (state record):** male infant, white, about 1 year old, 2'8", 25 lb. Eyes unknown; hair unknown or completely bald (NCIC wording). Current age listed: 52, implying birth c. 1974. State-record photo described as an infant in a red/white striped outfit, held by a partially visible adult. No usable image URL was found in the November 2026 research — no photograph of Christopher is reproduced here.
 - **No NamUs number and no NCMEC listing for Christopher was found.** The NamUs Goza search of 29 November 2026 also returns no Christopher. Do not invent a NamUs number for him.
 
 ---
