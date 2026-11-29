@@ -8,6 +8,10 @@ This repository is the public case file, built from verified records only. See [
 
 *Brenda Sue Goza, circa 1975. Photo: The Charley Project.*
 
+![Christopher Adam Goza as an infant](images/christopher-goza-c1975.jpg)
+
+*Christopher Adam Goza as an infant. Photo: Arkansas Never Forgotten, record 86.*
+
 ## At a glance
 
 | | Brenda Sue Goza | Christopher Adam Goza |

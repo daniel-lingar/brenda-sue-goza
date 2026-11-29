@@ -35,6 +35,10 @@
 
 *Brenda Sue Goza, circa 1975. Photo: The Charley Project.*
 
+![Christopher Adam Goza as an infant](images/christopher-goza-c1975.jpg)
+
+*Christopher Adam Goza as an infant, in a red-and-white striped outfit. Photo: Arkansas Never Forgotten, record 86.*
+
 ---
 
 ## §2 — Verified from NamUs, direct read 29 November 2026
@@ -82,7 +86,7 @@ No Christopher Goza appears in these results. That is a NamUs-search result only
 
 - Christopher Adam Goza, infant son of Brenda Sue Goza, disappeared with her on 7 December 1975. He is **still listed missing under his own separate open record** — this is the central correction to retellings that say only "it is unclear whether the son was ever located."
 - **His record:** Arkansas Never Forgotten, **record 86**, same date, same agency, same sheriff's case number **A011080** (no hyphen), checked live on the Arkansas Never Forgotten site on 28 November 2026. That site is JavaScript-rendered and frequently blocks or fails to load for external fetches; a failed load is not evidence against the record.
-- **His description (state record):** male infant, white, about 1 year old, 2'8", 25 lb. Eyes unknown; hair unknown or completely bald (NCIC wording). Current age listed: 52, implying birth c. 1974. State-record photo described as an infant in a red/white striped outfit, held by a partially visible adult. No usable image URL was found in the November 2026 research — no photograph of Christopher is reproduced here.
+- **His description (state record):** male infant, white, about 1 year old, 2'8", 25 lb. Eyes unknown; hair unknown or completely bald (NCIC wording). Current age listed: 52, implying birth c. 1974. His photograph (shown above, §1) is from the state record: an infant in a red/white striped outfit, held by a partially visible adult. NamUs carries no photograph of Christopher — its MP73810 images are both of Brenda.
 - **No NamUs number and no NCMEC listing for Christopher was found.** The NamUs Goza search of 29 November 2026 also returns no Christopher. Do not invent a NamUs number for him.
 
 ---
