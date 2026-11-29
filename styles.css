@@ -279,6 +279,19 @@ dd { margin: 0 0 0 var(--s2); }
 /* --- Figures: explicit dimensions in HTML prevent layout shift ---------- */
 figure { margin: 0 0 var(--s3); max-width: var(--measure); }
 figure img { border: 1px solid var(--rule); }
+/* Side-by-side photos: both shown at the same height. Christopher's
+   original is small (94x204), so it is upscaled to match — it will look
+   softer than Brenda's, there is no sharper copy of it. */
+.photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  align-items: flex-start;
+  margin: 0 0 var(--s3);
+  max-width: var(--measure);
+}
+.photo-row figure { margin: 0; }
+.photo-row figure img { height: 420px; width: auto; max-width: 100%; }
 figcaption {
   font: 0.875rem/1.5 var(--font-sans);
   color: var(--muted);
@@ -317,6 +330,7 @@ figcaption {
 @media (max-width: 600px) {
   .site-header h1 { font-size: 2rem; }
   h2 { font-size: 1.5rem; }
+  .photo-row figure img { height: 320px; }
   .site-header, .site-nav, .layout, .site-footer { padding-left: var(--s2); padding-right: var(--s2); }
   table { min-width: 560px; }
   .toc ul { columns: 1; }
