@@ -2,7 +2,7 @@
 
 Brenda Sue Goza, 18, and her infant son Christopher Adam Goza disappeared from their home in Clarksville, Johnson County, Arkansas, on **Sunday, December 7, 1975**. Both are still listed missing.
 
-This repository is the public case file, built from verified records only. See [case-file.md](case-file.md) for the full file.
+This repository is the public case file, built from verified records only. See [the full case file](case-file.md).
 
 ## At a glance
 
@@ -42,6 +42,6 @@ Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 728
 
 ## Sources
 
-NamUs MP73810 (direct read 29 Nov 2026) · Arkansas Never Forgotten, record 86 (checked live 28 Nov 2026) · Doe Network 4130DFAR · Charley Project · Missing Persons Map · CrimeWatchers. Full source list in [case-file.md](case-file.md).
+NamUs MP73810 (direct read 29 Nov 2026) · Arkansas Never Forgotten, record 86 (checked live 28 Nov 2026) · Doe Network 4130DFAR · Charley Project · Missing Persons Map · CrimeWatchers. Full source list in [the full case file](case-file.md).
 
 *Public edition, 29 November 2026. Built from verified records only.*
