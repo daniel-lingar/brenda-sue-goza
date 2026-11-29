@@ -233,8 +233,10 @@ section { margin-top: 3.2rem; }
   .photo-frame { float: none; margin: 0 0 1rem; }
   .photo-frame img { height: 260px; }
 }
-/* Facts as definition-list rows with mono uppercase dt. */
-dl.facts { margin: 0; }
+/* Facts as definition-list rows with mono uppercase dt.
+   Clear the floated photo frame: grid rows do not shrink around a float,
+   so without this the first rows run underneath the photo. */
+dl.facts { margin: 0; clear: right; }
 dl.facts .row {
   display: grid; grid-template-columns: 8.6rem 1fr; gap: .4rem .9rem;
   padding: .42rem 0; border-top: 1px dotted var(--line);
