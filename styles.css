@@ -142,6 +142,9 @@ img { display: block; max-width: 100%; height: auto; }
   text-transform: uppercase;
 }
 .hero .scroll-cue a { text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+/* Counter sits directly under the photos now, so it takes its gap
+   from the photos below it instead of pushing down from above. */
+.hero .elapsed { margin: 0 0 1.4rem; }
 @media (max-width: 699px) {
   .hero-photos { gap: .7rem; flex-wrap: nowrap; }
   .hero-photos figure { flex: 1 1 0; min-width: 0; padding: 6px 6px 5px; }
