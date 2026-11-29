@@ -89,11 +89,15 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
-/* --- Header block -------------------------------------------------------- */
+/* --- Header block: solid accent band, like the Horner Archive header.
+   This is what keeps the page from reading as black-and-white: the
+   colour is a full block at the top, not just a thin rule. */
 .site-header {
-  max-width: var(--col-max);
-  margin: 0 auto;
-  padding: var(--s5) var(--s2) var(--s3);
+  max-width: none;
+  margin: 0;
+  padding: var(--s5) max(5vw, 1.2rem) var(--s3);
+  background: var(--accent);
+  color: #fafaf8;
 }
 /* Case number + jurisdiction, small caps / monospace, top-left. */
 .case-kicker {
@@ -101,7 +105,7 @@ a:focus-visible {
   font: 0.8125rem/1.5 var(--font-mono);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: #b9c6d0;
 }
 .site-header h1 {
   margin: 0 0 var(--s1);
@@ -115,9 +119,9 @@ a:focus-visible {
 .verified-line {
   margin: 0;
   font: 0.875rem/1.5 var(--font-sans);
-  color: var(--accent-ink);
-  border-left: 3px solid var(--accent);
-  background: var(--accent-tint);
+  color: #fff;
+  border-left: 3px solid #fff;
+  background: rgba(255, 255, 255, 0.14);
   padding: var(--s1) var(--s2);
   max-width: var(--measure);
 }
@@ -129,12 +133,13 @@ a:focus-visible {
   margin: 0 auto;
 }
 
-/* --- Top navigation ------------------------------------------------------ */
+/* --- Top navigation: tinted bar under the solid header ------------------- */
 .site-nav {
   max-width: var(--col-max);
   margin: 0 auto;
   padding: var(--s1) var(--s2);
   font: 0.875rem/1.9 var(--font-sans);
+  background: var(--accent-tint);
 }
 .site-nav a { margin-right: var(--s3); }
 
@@ -235,7 +240,8 @@ thead th {
   border-bottom: 1px solid var(--ink);
   position: sticky;
   top: 0;
-  background: var(--paper);
+  background: var(--accent);
+  color: #fff;
 }
 tbody tr:nth-child(even) { background: var(--zebra); }
 th[scope="row"] { font-weight: 700; white-space: nowrap; }
