@@ -14,44 +14,43 @@
      so the site still works offline (it just falls back to Georgia /
      system sans / system mono).
    - Column width: .wrap max-width (68rem) caps the whole page.
-   - Light only, by design: the warm-paper look IS the page's identity,
-     so there is no dark theme. color-scheme: light (meta + :root) stops
-     phones in dark mode from inverting it to black.
+   - Dark by design: the page is a dark case file — warm near-black
+     paper, light ink, one salmon-red accent. color-scheme: dark
+     (meta + :root) so phones render it dark whatever their setting.
    - Spacing: sections use margin-top 3.2rem; the 8/16/24/32/48/64px
      scale is used for paddings and gaps — use it instead of inventing
      new pixel values.
    ========================================================================== */
 
 :root {
-  color-scheme: light;
-  /* Palette — warm paper, near-black ink, one oxblood accent */
-  --bg: #f2f1ed;            /* page background: warm off-white paper */
-  --surface: #fbfaf7;       /* cards, tables, callouts sit on this */
-  --surface-2: #eceae3;     /* photo-frame backing, table header rows */
-  --ink: #211d18;           /* body text */
-  --ink-soft: #4c463d;      /* secondary text, subheads */
-  --ink-faint: #6f695c;     /* captions, mono labels, footer. Darkened from the
-                               reference's #7d7668 so it reaches 4.5:1 on paper. */
-  --line: #d5d0c3;          /* hairline rules and card borders */
-  --line-strong: #b3ac9a;   /* double rules, photo-frame borders */
-  --accent: #7c211c;        /* THE accent: oxblood. Links, badges, stamps,
+  color-scheme: dark;
+  /* Palette — dark case file: warm near-black paper, light ink, salmon accent */
+  --bg: #16140f;            /* page background: warm near-black */
+  --surface: #201d17;       /* cards, tables, callouts sit on this */
+  --surface-2: #2a261e;     /* photo-frame backing, table header rows */
+  --ink: #ede7da;           /* body text */
+  --ink-soft: #c9c1b0;      /* secondary text, subheads */
+  --ink-faint: #9a917e;     /* captions, mono labels, footer */
+  --line: #3b362b;          /* hairline rules and card borders */
+  --line-strong: #57503e;   /* double rules, photo-frame borders */
+  --accent: #e08a80;        /* THE accent: salmon red. Links, badges, stamps,
                                callout borders, section numbers. */
-  --accent-soft: #f3e3e0;   /* pale tint of the accent (stamp, flags) */
-  --gold: #8a6d1f;          /* warnings only — the §7 unverified box */
-  --gold-text: #6b5316;     /* darker gold for text on --gold-soft (warn heading);
-                               plain --gold on gold-soft is only 4.07:1. */
-  --gold-soft: #f1ead3;     /* pale tint of gold, warn-box background */
-  --unknown: #5c6670;        /* "not settled / not in the record" grey-blue */
-  --unknown-soft: #e6e9ec;  /* pale tint of unknown */
-  --shadow: 0 1px 2px rgba(33,29,24,.06), 0 8px 28px rgba(33,29,24,.07);
+  --accent-soft: #3a2320;   /* dark tint of the accent (stamp, flags) */
+  --on-accent: #171410;     /* dark text on the salmon accent (section badges) */
+  --gold: #d3af5e;          /* warnings only — the §7 unverified box */
+  --gold-text: #d3af5e;     /* gold text on --gold-soft */
+  --gold-soft: #38301c;     /* dark tint of gold, warn-box background */
+  --unknown: #a7b4c0;       /* "not settled / not in the record" grey-blue */
+  --unknown-soft: #262d33;  /* dark tint of unknown */
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 28px rgba(0,0,0,.35);
   /* Type — Google Fonts with system fallbacks (see <head> in each page) */
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: "Archivo", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
 }
 
-/* No dark theme: this page is warm paper by design. Phones in dark
-   mode are held to the light palette by color-scheme: light above. */
+/* Dark is the design: the tokens above are the dark palette. There is
+   no light theme; color-scheme: dark holds it on every device. */
 
 /* --- Base ---------------------------------------------------------------- */
 * { box-sizing: border-box; }
@@ -208,7 +207,7 @@ section { margin-top: 3.2rem; }
   display: inline-block;
   font-family: var(--mono); font-size: .75rem; font-weight: 600;
   letter-spacing: .14em; text-transform: uppercase;
-  color: #fff; background: var(--accent); border-radius: 3px;
+  color: var(--on-accent); background: var(--accent); border-radius: 3px;
   padding: .2rem .5rem;
 }
 .sec-head h2 {
@@ -419,7 +418,7 @@ td p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
 .sources li { margin-bottom: .55rem; }
 .sources .verified {
   font-family: var(--mono); font-size: .68rem; font-weight: 600;
-  letter-spacing: .07em; text-transform: uppercase; color: #4c7a45;
+  letter-spacing: .07em; text-transform: uppercase; color: #9cc493;
 }
 
 /* --- Layout: content column + sticky TOC (case file only) ----------------- */
