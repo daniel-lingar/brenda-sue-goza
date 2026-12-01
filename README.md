@@ -18,13 +18,13 @@ This repository is the public case file, built from verified records only. See [
 |---|---|---|
 | Missing since | Sunday, 7 December 1975 | Sunday, 7 December 1975 |
 | Missing from | Clarksville, AR 72830, Johnson County | Same |
-| Age then | 18 (NamUs / state record); 21 in older listings — disputed | About 1 year |
+| Age then | 18 (NamUs / state record) | About 1 year |
 | Height / weight | 5'4", 120 lb | 2'8", 25 lb |
 | Hair / eyes | Black hair, brown eyes | Hair unknown; eyes unknown |
 | Status | Still listed missing | Still listed missing, under his own separate open record |
 | NamUs | **MP73810** | None found |
 | State record | Arkansas Never Forgotten | Arkansas Never Forgotten **record 86** |
-| Sheriff's case | **A011-080** | Same case number |
+| Sheriff's case | **A011-080** (NamUs; unverified with JCSO; Doe Network: N/A) | Same case number |
 
 ## The record, in one sentence
 
@@ -36,13 +36,13 @@ Most retellings say it is "unclear whether the son was ever located." That is wr
 
 ## What is not settled
 
-- **Age:** 18 in the state record vs 21 in older listings. No date of birth is published in any verified record.
+- **Date of birth:** none published in any verified record. (Age is settled at 18 — NamUs and the state record; "21" in Charley Project and Doe Network listings.)
 - **Christopher's NamUs number:** none found. Do not invent one.
 - **Duplicate numbers** (MP10072, MP10215, 22-00629) look like legacy / aggregator duplicates of MP73810, not second cases.
 
 ## Unverified family material
 
-Family research is in §7 of the case file, labelled unverified and kept separate from the case record. Gary Goza is named there only as a candidate husband — the marriage is not proven — and the "declared dead to remarry" claim is marked unverified rumor. Nothing in §7 is case-record fact.
+Family research is in §7 of the case file, labelled unverified and kept separate from the case record. Gary Goza is named there as Brenda's husband by family confirmation (30 November 2026) — the paper record is still outstanding — and the "declared dead to remarry" claim is marked unverified rumor. Nothing in §7 is case-record fact.
 
 ## Tips
 
@@ -52,4 +52,4 @@ Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 728
 
 NamUs MP73810 (direct read 29 Nov 2026) · Arkansas Never Forgotten, record 86 (checked live 28 Nov 2026) · Doe Network 4130DFAR · Charley Project · Missing Persons Map · CrimeWatchers. Full source list in [the full case file](case-file.md).
 
-*Public edition, 29 November 2026. Built from verified records only.*
+*Public edition, 29 November 2026; corrections 30 November 2026. Built from verified records only.*

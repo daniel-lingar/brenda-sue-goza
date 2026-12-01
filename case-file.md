@@ -1,6 +1,6 @@
 # Brenda Sue Goza — Case File
 ## Missing persons, Johnson County, Arkansas — Case A011-080
-### Built from verified records only · 29 November 2026
+### Built from verified records only · 29 November 2026; corrections 30 November 2026
 ### Public edition — family material labelled unverified (§7)
 
 **Scope.** This file is the public case record for Brenda Sue Goza and her infant son Christopher Adam Goza, both missing from Clarksville, Arkansas, since 7 December 1975. It is built only from what has been verified in the public record.
@@ -17,16 +17,16 @@
 |---|---|---|
 | **Missing since** | Sunday, 7 December 1975 | Sunday, 7 December 1975 |
 | **Missing from** | Clarksville, Arkansas 72830, Johnson County — from their residence | Same |
-| **Age then** | 18 (NamUs / state record); 21 in older listings — disputed, see §5 | About 1 year |
+| **Age then** | 18 (NamUs / state record); 21 in Charley Project and Doe Network listings, see §5 | About 1 year |
 | **Current age listed** | 69 | 52 (state record; implies birth c. 1974) |
 | **Sex / race** | Female, White / Caucasian | Male infant, white |
 | **Height / weight** | 5'4" (64"), 120 lb | 2'8", 25 lb |
 | **Hair / eyes** | Black hair, brown eyes | Hair unknown or completely bald (NCIC wording); eyes unknown |
-| **Distinctive features** | Mole on cheek (state record) | None recorded |
+| **Distinctive features** | None recorded | None recorded |
 | **Status** | Still listed missing | Still listed missing, under his own separate open record |
 | **NamUs number** | **MP73810** | None found |
 | **State record** | Arkansas Never Forgotten (number not separately stated in the sources read) | Arkansas Never Forgotten **record 86** |
-| **Sheriff's case** | **A011-080** (Christopher's record drops the hyphen: A011080) | Same case number |
+| **Sheriff's case** | **A011-080** as listed on NamUs MP73810 (entered by case owner Lt. Jennifer McLemore; unverified with JCSO; Doe Network records it as N/A). Christopher's record drops the hyphen: A011080 | Same case number |
 | **Agency** | Johnson County Sheriff's Office | Same |
 
 **Tips:** Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 72830, (479) 754-2200. The Doe Network / older NamUs listings also give (479) 754-7810 and "SVU Det. Jennifer McLemore" — current assignment unconfirmed; use the main sheriff's number first. Sheriff transition, 2026: Tom Hughes resigned May 2026; Grant Nicely is interim sheriff through 31 December 2026; Gaston Griggs was elected 3 November 2026, to be sworn in 1 January 2027.
@@ -56,6 +56,7 @@
 - **Hair colour:** Black. Head / body / facial hair description: none entered ("--").
 - **Left eye colour:** Brown. **Right eye colour:** Brown. Eye description: none entered.
 - **Distinctive physical features:** No Information Entered.
+- **Correction 30 November 2026:** the §1 table previously listed "Mole on cheek (state record)". Removed — NamUs Distinctive Physical Features says "No Information Entered", and the family does not recognise a mole on Brenda. The state-record attribution was never verified.
 - **Clothing and accessories:** No Information Entered.
 - **Transportation:** No Information Entered.
 - **NamUs case created:** 21 September 2020. (A secondary copy, CrimeWatchers, says 22 September 2020 — a one-day difference, likely a timezone / snapshot artefact; the NamUs page itself says 21 September.)
@@ -65,7 +66,7 @@
 
 - **No date of birth.** Age 18 is all it gives.
 - **No name and no separate case number for the infant son.** He appears only as "her infant son" in the circumstances sentence.
-- **No agency case number** on the page itself. A011-080 comes from the state record / secondary sites quoting NamUs, not from this page.
+- **Agency case number:** the page lists "Agency Case Number: A011-080" under the JCSO contact block (case owner Lt. Jennifer McLemore) — verified by direct read 30 November 2026. Unverified with JCSO directly; Doe Network records it as "N/A"; NamUs "Date Reported" is blank.
 - **No reporter, no report date, no time of day, no last person to see her, no clothing, no vehicle, no search record, no statement about foul play.** Clothing, features and transportation are "No Information Entered."
 
 ### NamUs "Goza" search, 29 November 2026 — 5 hits
@@ -105,7 +106,7 @@ No Christopher Goza appears in these results. That is a NamUs-search result only
 
 ### Sheriff's case number A011-080
 
-- The number is attached to the case by the state record and by Missing Persons Map ("The case is with Johnson County Sheriff's Office (case number A011-080)"). It does **not** appear on the NamUs MP73810 page itself. Treat A011-080 as the sheriff's / state case number, not as a NamUs field.
+- The number appears on the NamUs MP73810 page itself ("Agency Case Number: A011-080", case owner Lt. Jennifer McLemore) — verified by direct read 30 November 2026 — and in the state record and Missing Persons Map. It is unverified with JCSO directly; Doe Network records it as "N/A". Cite it only in that form until JCSO confirms.
 
 ### Duplicate-number flags — do NOT treat as separate cases
 
@@ -117,10 +118,10 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 
 ---
 
-## §5 — Age and date of birth: UNRESOLVED
+## §5 — Age and date of birth: 18, CONFIRMED
 
-- **NamUs / state record: 18** in December 1975; current age 69.
-- **Doe Network / older listings: 21**; date of birth unknown. CrimeWatchers flags it directly: "NamUs says she was 18. Doe Network says she was 21. Not sure which, if either, is correct."
+- **NamUs and the state record: 18** in December 1975; current age 69.
+- **"21" appears in the Charley Project and Doe Network listings**, both disagreeing with NamUs; the Charley Project page cites NamUs but says 21, and the error propagated through aggregators, Facebook, and the Websleuths thread title itself. "17" appears once in a broadcast roundup.
 - **Bottom line:** no date of birth is published in any verified record read so far. "Born c. 1957" is an inference from age 18 in December 1975, not a record. Do not put a DOB in the case file until a birth certificate or other primary record appears.
 
 ---
@@ -144,10 +145,10 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 
 *Everything in this section is secondary information only. It does not appear in NamUs, Charley Project, Doe Network, or the state missing-person records. Nothing here is case-record fact. Do not move any of it into §§1–6 without a primary record.*
 
-### Gary Goza — candidate husband, NOT proven
+### Gary Goza — husband, family-confirmed; paper record still outstanding
 
 - Gary Goza is the son of Felix D. Goza Jr.: *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149, states "F.D. Goza, Jr., had three children, appellants David Goza, Gary Goza, and Sharon Wheeler."
-- Gary is the candidate for Brenda Sue Goza's husband, but **that marriage is NOT proven**: no marriage record, obituary, newspaper article, or case file links Gary to the missing Brenda.
+- Gary Goza is Brenda Sue Goza's husband by family confirmation (Darren Wheeler, Gary's nephew, 30 November 2026): Gary and Brenda *were* married. No marriage record has yet been retrieved to confirm it on paper — the marriage index (1973–75) and the declaration-of-death file remain the targets. Martha Ann Goza's 2008 obituary names "Gary Goza (wife Brenda, Clarksville)" — the first published record naming a wife Brenda for Gary — but gives no maiden name or age, so it does not by itself settle that she is the missing Brenda Sue Goza.
 - A data-broker listing gives a Gary Goza born March 1956 in Clarksville; that is a data-broker record, not a verified marriage or identity record. Born March 1956, he would have been 19 in December 1975.
 - A data-broker listing links Gary to a "Brenda Lou Goza" born August 1957; that link is unresolved and must **NOT** be treated as the missing Brenda Sue Goza.
 - Claims that Gary later had Brenda legally declared dead so he could remarry are **unverified rumor**: no public record of a declaration of death or remarriage by Gary was found.
@@ -198,9 +199,9 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 ## §8 — Open questions / next steps
 
 1. **Christopher's NamUs status.** He has a state record (86) but no NamUs MP number found. Check whether NamUs ever carried a separate Christopher entry under a different spelling, and whether the sheriff's file treats the two as one case or two.
-2. **Brenda's DOB / age.** Settle 18 vs 21 with a primary record, such as Brenda's birth certificate. Do not use a family-tree date as settled.
+2. **Brenda's DOB.** Age is settled at 18 (NamUs and the state record). What remains is a date of birth — a birth certificate would settle it. Do not use a family-tree date as settled.
 3. **Sheriff's file.** Confirm A011-080 directly with the Johnson County Sheriff's Office (301 Porter Industrial Rd, (479) 754-2200) and ask whether the file names a reporter, a report date, or a residence address — none of which is in the public record.
-4. **Gary–Brenda marriage.** ADH marriage coupons, bride "Brenda Gibson," $10 — the single check that would settle the husband question and, with it, the whole Felix D. Goza Jr. father-in-law chain.
+4. **Gary–Brenda marriage.** The husband question is now family-confirmed (30 November 2026); ADH marriage coupons, bride "Brenda Gibson," $10, remain the single check that would settle it on paper and, with it, the whole Felix D. Goza Jr. father-in-law chain.
 5. **Duplicate numbers.** Confirm with NamUs / the state whether MP10072, MP10215, and 22-00629 are legacy / aggregator duplicates of MP73810, so they stop being re-listed as if they were separate cases.
 6. **Property.** Assessor's parcel cards and sales history for 686 County Road 3520 and 966 County Road 4418, plus a Circuit Clerk grantor/grantee index search, 1970–2010 — only if the marriage link is first established; on their own the parcels prove nothing about 1975.
 7. **Martha Ann Goza.** Full 2008 obituary and any marriage record — to settle whether she was Felix D. Goza Jr.'s wife / Gary's mother.
@@ -222,4 +223,4 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 - Arkansas Gravestones — Felix D. Goza, military marker #735459 and shared stone #735462; Martha Ann Goza #735463; Felix Dotson Goza Sr. #418569 / #418571; Felix "Dot" Goza #1296617.
 - Websleuths thread for Brenda Goza — read live 28 Nov 2026 (forum claims only; see §7).
 
-*Public edition, 29 November 2026. Built from verified records only. Family material is in §7, labelled unverified. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*
+*Public edition, 29 November 2026; corrections 30 November 2026. Built from verified records only. Family material is in §7, labelled unverified. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*
