@@ -28,7 +28,7 @@ This repository is the public case file, built from verified records only. See [
 
 ## The full case file
 
-Ten sections, in the order a detective would work the case. See [the full case file](case-file.md).
+Eleven sections, in the order a detective would work the case. See [the full case file](case-file.md).
 
 1. **§1 The Case** — at a glance: two people, one date, one agency, one case number.
 2. **§2 The Missing** — Brenda and Christopher: photos, records, and the state-record screenshot showing the mole.
@@ -40,6 +40,7 @@ Ten sections, in the order a detective would work the case. See [the full case f
 8. **§8 Why It Don't Add Up** — six mismatches, each stated with its evidence.
 9. **§9 UNVERIFIED family material** — kept separate from the case record, labelled unverified.
 10. **§10 Sources and How to Help** — every source, and the sheriff's number.
+11. **§11 The Family Tree** — four generations of the Goza family, built only from verified records, with every uncertainty marked and the merge traps named.
 
 ## The record, in one sentence
 
@@ -79,4 +80,4 @@ Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 728
 
 NamUs MP73810 (direct read 29 Nov 2026) · Arkansas Never Forgotten, Brenda record 189 and Christopher record 84 (checked live 2 Dec 2026) · Doe Network 4130DFAR · Charley Project · Missing Persons Map · CrimeWatchers. Full source list in [the full case file](case-file.md).
 
-*Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026. Built from verified records only.*
+*Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026. Built from verified records only.*

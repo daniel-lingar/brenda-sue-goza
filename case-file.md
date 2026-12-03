@@ -1,6 +1,6 @@
 # Brenda Sue Goza — Case File
 ## Missing persons, Johnson County, Arkansas — Case A011-080
-### Built from verified records only · 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026
+### Built from verified records only · 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026
 ### Public edition — family material labelled unverified (§9)
 
 **Scope.** This file is the public case record for Brenda Sue Goza and her infant son Christopher Adam Goza, both missing from Clarksville, Arkansas, since 7 December 1975. It is built only from what has been verified in the public record.
@@ -361,4 +361,82 @@ Six mismatches, each stated with its evidence. Nothing here is speculation — e
 
 **If you know something:** Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 72830, **(479) 754-7724** (business line; (479) 754-2200 is the jail line). Sheriff's case A011-080 (Brenda) / A011080 (Christopher). NamUs MP73810. Brenda's state record: [record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza). Christopher's state record: [record 84](https://neverforgotten.ar.gov/details/84?page=1&name=Christopher%20Goza).
 
-*Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026. Built from verified records only. Family material is in §9, labelled unverified. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*
+---
+
+## §11 — The Family Tree
+
+Four generations of the Goza family, built only from the records named at the end of this section — court records, obituaries, gravestones, and the marriage record. Nothing here was copied from a family-tree website. The Goza tree on FamilySearch is known to be wrong in places (wrong merges between men of the same name), and no part of it was used. Where a link is not proven, this section says so in the same line.
+
+**How to read this tree.**
+- A link with no marker is **verified** — the record behind it is named in "Records behind this tree" below.
+- **[Family-confirmed]** — the family confirms it; the paper record is still outstanding.
+- **[Lead only]** — an unverified lead, kept in its own box below. Not fact.
+
+### Generation 1 — William Thomas Goza and Ada Williams
+
+- **William Thomas Goza** — b. 20 October 1867, Hot Spring, Arkansas; d. 30 March 1947. Married **Ada Williams** (b. 28 December 1868; d. 13 January 1937) on 13 May 1886, Hot Spring County. [1]
+
+### Generation 2 — Felix Dotson Goza Sr. and Dixie Mae Williams Goza
+
+- **Felix Dotson Goza Sr.** — b. 30 December 1889, Donaldson; d. 9 September 1960. Married **Dixie Mae Williams Goza** (b. 12 July 1898; d. 19 August 1981, Little Rock; buried Shadowlawn Cemetery, Hot Spring County, shared stone with Felix Sr.) on 27 October 1923, Hot Spring County. [2] [3] [4]
+
+### Generation 3 — children of Felix Sr. and Dixie
+
+- **Wanda Lorita Goza** — b. 6 September 1924, Donaldson; d. 16 August 2002; married Potts.
+- **Wilda Juanita Goza** — b. 6 September 1924, Donaldson; d. 23 August 2001; married Rhodes.
+- **Felix D. Goza Jr.** — b. 26 October 1929, Malvern; d. 11 October 1989. [5] [7] Married Martha Ann Davidson Goza — see Generation 4.
+- **William Paul Goza** — b. 1 March 1934, Malvern; d. 16 March 2020.
+
+### Generation 4 — children of Felix D. Goza Jr. and Martha Ann Davidson Goza
+
+**Martha Ann Davidson Goza** — b. 5 September 1931, Malvern; d. 26 July 2008, Clarksville; daughter of James Homer and Esther Wallis Davidson; buried Oakland Memorial Cemetery, Clarksville, shared double stone with Felix D. Goza Jr. The marriage is confirmed by her 2008 obituary ("husband of 41 years") and the shared stone; no marriage record has been retrieved, and the date is not pinned. [6]
+
+- **David Goza** — married Rossitza; Norman, Oklahoma.
+- **Gary Lynn Goza** — b. March 1956, Clarksville. [8]
+  - **[Family-confirmed] Brenda Sue Goza** — b. 1957. [9] Married Gary; the marriage is family-confirmed, 30 November 2026, and the paper record is outstanding.
+    - **[Family-confirmed] Christopher Adam Goza** — son of Brenda; father Gary per family confirmation, conditional on the marriage. Arkansas Never Forgotten record 84. "Adam" from the state record's display of his name.
+- **Sharon Wheeler née Goza** — Clarksville High School Class of 1971; married Darrel Wheeler, Lamar.
+  - Children — names withheld on this page.
+- **Felicia Ann Goza** — 9–19 April 1952, lived 10 days; buried Ouachita Cemetery, Donaldson.
+
+**Brenda's candidate family — lead only.** This box is not part of the verified tree. It is the one lead for Brenda's own parents, from a single obituary. Nothing here is proven, and it must not be read as fact.
+
+- **Ann Posey Sears** (candidate mother) — c. 1933–2010, Nicholasville, Kentucky. Her 23 November 2010 obituary names a daughter "Brenda Goza". That is the only public source found naming a "Brenda Goza" as a daughter in a Johnson County family.
+- **Gordon Russell Gibson** (candidate father, 1933–1973) — hypothesis only. It rests on Ann being Brenda's mother, which is unproven.
+- **Conflict.** Hannah Gibson's obituary says her paternal grandparents were "Gordon Russell and Cynthia Gibson" — not Ann. A pasted summary gives Ann's full name as "Cynthia Ann (Posey) Gibson Sears", which would resolve this, but "Cynthia" is not verified by any record read so far; her own obituary calls her only "Ann". Do not assert Ann was Brenda's biological mother or Gordon her father without a birth or marriage record.
+- **Candidate siblings, per Ann's obituary:** Thomas Gibson and Steven Russell (both predeceased Ann), Donna Nowacke, Helen Nichols, Gordon Gibson.
+- **Not the same Brenda.** Ann's obituary also names a stepdaughter, "Brenda Lee Russell" of Morrilton — a different Brenda, not the missing Brenda Goza.
+- Brenda's maiden name, Gibson, is a lead only. No birth record, marriage record, or obituary directly ties the missing Brenda to the Gibson family.
+
+**Not this family — do not merge.** These Gozas share the name but are documented as different people. They are the merge traps a family-tree website will hand you.
+
+- **Felix Dotson Goza** (29 December 1896 – 5 February 1979, Union County, wife Eva) — a different man from Chancellor Felix Dotson Goza Sr. Do not merge them.
+- **Franklin D. R. Goza** (26 July 1932 – 7 February 1994, Marine 1LT, Korea) — a different man.
+- **L. M. Goza** — Arkadelphia school superintendent 1925–1958, namesake of Goza Middle School. No relation to this family has been established.
+- **Brenda Sue "B.B." Goza** (4 September 1948 – 20 September 2008, West Monroe, Louisiana) — a documented separate Mississippi-rooted branch, closed. She was 27 and living in Monroe in 1975; she cannot be the missing 18-year-old.
+- The Grand Lodge of Arkansas Masonic Death Records index misspells Felix D. Goza Jr.'s name. The index entry is treated as an error; the stone reads "Felix D. Goza".
+
+### Notes
+
+1. William Thomas Goza and Ada Williams were married 13 May 1886, Hot Spring County; one copy of the record says 12 May — a one-day discrepancy. The county index misspells him "W F Giza"; search both spellings. Ada's dates carry a second variant: the FamilySearch page header gives 28 Oct 1868 – 14 Jan 1937; the Find a Grave Index figures (28 Dec 1868 – 13 Jan 1937) are preferred.
+2. Felix Dotson Goza Sr.'s death is 9 September 1960 on his gravestone (and the Saline Courier Obituary Index); *Hyder v. Newcomb* says 7 September 1960. The stone is preferred; the question is not settled.
+3. Dixie Mae Williams Goza's birth is 12 July 1898 on her gravestone, corroborated by her marriage-record age (25 in October 1923) and the 1940 and 1950 censuses. FamilySearch tree data says 1894. The stone is preferred.
+4. Ada Williams's father was Russell Williams; Dixie Mae Williams's father was Sherrod Barksdale Williams Jr. Both were Hot Spring County Williamses. No relation between the two Williams lines is established.
+5. Felix D. Goza Jr.'s death is 11 October 1989 on both gravestones (single stone #735459 and double stone #735462); the SSA NUMIDENT record says 15 October 1989. The stones are preferred.
+6. The Felix D. Goza Jr.–Martha Ann Davidson Goza marriage is confirmed by her 2008 obituary ("husband of 41 years") and their shared double stone, but no marriage record has been retrieved and the date is not pinned. "41 years" implies about 1967, but the children were born in the 1950s — no year is computed here.
+7. Jr.'s stone reads "Felix D. Goza" and does not expand the "D". "Dotson" for Jr. rests on genealogy records (his father is Felix Dotson Goza Sr.); the stone is not the authority for it.
+8. Gary Lynn Goza's birth, March 1956, Clarksville, rests on a data-broker listing, not a verified identity record (see §5).
+9. Brenda Sue Goza's birth year, 1957, is the figure the listings give and the state record fits; the month is disputed — one listing says August, an Ancestry tree says 8 September — and no month or day is used here. Her maiden name, Gibson, is an unverified lead only; see the lead box above.
+
+### Records behind this tree
+
+- **Verified** — *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149 — Gary, David Goza, and Sharon Wheeler as F. D. Goza Jr.'s children.
+- **Verified** — William Paul Goza obituary, J.A. Funk Funeral Home, Malvern — F. D. Goza Jr. as Felix Dotson Goza Sr.'s son; Paul born 1 March 1934 to Felix Dotson Goza Sr. and Dixie Williams Goza.
+- **Verified** — Martha Ann Davidson Goza obituary, Roller-Cox Funeral Home, Clarksville, 2008 — "husband of 41 years, F.D. Goza"; children David, Gary, Sharon, and predeceased Felicia Ann; Gary's wife Brenda.
+- **Verified** — Arkansas, County Marriages, 1837–1957 — Felix D. Goza and Dixie Williams, 27 October 1923, Hot Spring County.
+- **Verified** — Arkansas Gravestones — Felix Dotson Goza Sr. #418569 and #418571 (Shadowlawn Cemetery, Hot Spring County); Felix D. Goza #735459 and #735462, Martha Ann Goza #735463 (Oakland Memorial Cemetery, Clarksville); Felix Goza of Union County #1296617.
+- **Lead only** — Ann Posey Sears obituary, GenealogyBuff, Johnson County Obituary Collection p. 81 — names a daughter "Brenda Goza". Lead only; see the box above.
+- **Lead only** — Hannah Gibson obituary — names her paternal grandparents "Gordon Russell and Cynthia Gibson". Lead only; the "Cynthia" conflict is in the box above.
+- Arkansas Never Forgotten — Christopher Adam Goza, record 84 (state record; "Adam" from the record's display of his name).
+
+*Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026. Built from verified records only. Family material is in §9, labelled unverified. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*
