@@ -255,7 +255,7 @@ Felix D. Goza Jr. was the son of Felix Dotson Goza Sr. and the father of Gary Go
 
 - **Born:** 26 October 1929, Malvern. **Died:** October 1989 — the stones as read say 11 October; SSDI and the compiled genealogy say 15 October. Do not settle 11 vs 15 October until the stone is re-read from a photo.
 - **Johnson County Treasurer, documented 1982–83 only** (*Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95, 1983). Whether he held the office in 1975 is **not** verified.
-- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. No 32nd-degree / Scottish Rite source and no building named after him was found. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
+- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
 - "Never left Johnson County" is a family account — and loose: he was born in Malvern, so he came to Johnson County and stayed.
 - **Burial:** Oakland Memorial Cemetery, Johnson County.
 
@@ -302,7 +302,7 @@ Six mismatches, each stated with its evidence. Nothing here is speculation — e
 - **Death date — conflict:** the stones as read say 11 October 1989; SSDI and the compiled genealogy say 15 October 1989. Do not treat 11 October as settled until the stone is re-read from a photo. Birth 26 October 1929 matches the compilation.
 - Son of Felix Dotson Goza Sr., verified via the William Paul Goza obituary (Paul was born to Felix Dotson Goza Sr. and Dixie Williams Goza, and was preceded in death by siblings including F. D. Goza Jr.). Three children: David Goza, Gary Goza, Sharon Wheeler (2010 Ark. App. 149).
 - Johnson County Treasurer, documented **only** in 1982–83 in *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983); treasurer in 1975 is **NOT** verified.
-- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. No judgeship, no 32nd-degree / Scottish Rite source, and no building named after him was found. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
+- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. No judgeship was found. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
 - Burial: Oakland Memorial Cemetery, Johnson County.
 
 ### Felix Dotson Goza Sr. — the judge, Gary's grandfather, NOT the father-in-law
