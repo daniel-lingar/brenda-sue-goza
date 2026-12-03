@@ -61,7 +61,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--serif);
-  font-size: 1.0625rem;
+  font-size: 1.25rem;
   line-height: 1.62;
 }
 a { color: var(--accent); text-underline-offset: 3px; }
@@ -72,7 +72,7 @@ a:focus-visible {
 }
 button, summary { min-height: 2.5rem; }
 p { margin: 0 0 .9rem; }
-h3 { font-size: 1.22rem; font-weight: 700; margin: 1.6rem 0 .5rem; }
+h3 { font-size: 1.44rem; font-weight: 700; margin: 1.6rem 0 .5rem; }
 /* Record IDs, case numbers, phone numbers, URLs, §-labels: monospace with
    a light background, so they read as data, not prose. */
 code {
@@ -92,7 +92,7 @@ img { display: block; max-width: 100%; height: auto; }
   border-bottom: 3px double var(--line-strong);
   padding: 1.1rem 0 .9rem;
   display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; align-items: baseline;
-  font-family: var(--mono); font-size: .78rem; letter-spacing: .08em;
+  font-family: var(--mono); font-size: .92rem; letter-spacing: .08em;
   text-transform: uppercase; color: var(--ink-soft);
 }
 .filebar b { color: var(--ink); font-weight: 600; }
@@ -101,7 +101,7 @@ img { display: block; max-width: 100%; height: auto; }
 .site-nav {
   padding: .7rem 0;
   display: flex; flex-wrap: wrap; gap: .4rem 1.5rem;
-  font-family: var(--mono); font-size: .78rem; letter-spacing: .06em;
+  font-family: var(--mono); font-size: .92rem; letter-spacing: .06em;
   text-transform: uppercase;
   border-bottom: 1px solid var(--line);
 }
@@ -128,17 +128,17 @@ img { display: block; max-width: 100%; height: auto; }
 .hero-photos img { display: block; height: 340px; width: auto; filter: contrast(1.03); }
 .hero-photos figcaption {
   width: 0; min-width: 100%;
-  font-family: var(--mono); font-size: .66rem; line-height: 1.45;
+  font-family: var(--mono); font-size: .78rem; line-height: 1.45;
   color: var(--ink-soft); padding-top: 6px; text-align: left;
 }
 .hero .kicker {
-  font-family: var(--mono); font-size: .8rem; font-weight: 600;
+  font-family: var(--mono); font-size: .94rem; font-weight: 600;
   letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
   margin: 0 0 .5rem;
 }
 .hero .scroll-cue {
   margin: 1.6rem 0 0;
-  font-family: var(--mono); font-size: .85rem; letter-spacing: .08em;
+  font-family: var(--mono); font-size: 1rem; letter-spacing: .08em;
   text-transform: uppercase;
 }
 .hero .scroll-cue a { text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
@@ -149,35 +149,35 @@ img { display: block; max-width: 100%; height: auto; }
   .hero-photos { gap: .7rem; flex-wrap: nowrap; }
   .hero-photos figure { flex: 1 1 0; min-width: 0; padding: 6px 6px 5px; }
   .hero-photos img { height: 190px; width: auto; max-width: 100%; }
-  .hero-photos figcaption { font-size: .6rem; }
+  .hero-photos figcaption { font-size: .71rem; }
 }
 .hero h1 {
-  font-size: clamp(2.3rem, 6.5vw, 4.1rem);
+  font-size: clamp(2.71rem, 7.65vw, 4.82rem);
   line-height: 1.04; font-weight: 900; margin: 0 0 .35rem; letter-spacing: -.01em;
 }
 .hero h1 .amp { font-weight: 400; font-style: italic; color: var(--ink-soft); }
 .hero .sub {
-  font-size: clamp(1.08rem, 2.6vw, 1.35rem); color: var(--ink-soft);
+  font-size: clamp(1.27rem, 3.06vw, 1.59rem); color: var(--ink-soft);
   max-width: 44rem; margin: 0 auto;
 }
 /* Compact hero (case file): smaller title, no stamp, no counter. */
 .hero.compact { padding-bottom: 1rem; }
-.hero.compact h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.hero.compact h1 { font-size: clamp(2.35rem, 5.88vw, 3.53rem); }
 .hero .verified-line {
-  font-family: var(--mono); font-size: .78rem; letter-spacing: .06em;
+  font-family: var(--mono); font-size: .92rem; letter-spacing: .06em;
   text-transform: uppercase; color: var(--ink-soft); margin: .9rem 0 0;
 }
 .hero .verified-line b { color: var(--accent); }
 /* Rotated bordered stamp — the one deliberately "official" flourish. */
 .stamp {
   display: inline-block; margin-top: 1.3rem;
-  font-family: var(--mono); font-weight: 600; font-size: .92rem; letter-spacing: .14em;
+  font-family: var(--mono); font-weight: 600; font-size: 1.08rem; letter-spacing: .14em;
   color: var(--accent); border: 2.5px solid var(--accent); border-radius: 4px;
   padding: .45rem .9rem; transform: rotate(-2.2deg);
   background: var(--accent-soft);
 }
 .stamp small {
-  display: block; font-size: .68rem; letter-spacing: .1em;
+  display: block; font-size: .8rem; letter-spacing: .1em;
   font-weight: 500; margin-top: .15rem;
 }
 
@@ -190,14 +190,14 @@ img { display: block; max-width: 100%; height: auto; }
 .elapsed .nums { display: flex; gap: 1.6rem; }
 .elapsed .num { text-align: left; }
 .elapsed .num b {
-  font-family: var(--mono); font-size: 1.9rem; font-weight: 600;
+  font-family: var(--mono); font-size: 2.24rem; font-weight: 600;
   display: block; line-height: 1.1; font-variant-numeric: tabular-nums;
 }
 .elapsed .num span {
-  font-family: var(--mono); font-size: .7rem; letter-spacing: .12em;
+  font-family: var(--mono); font-size: .82rem; letter-spacing: .12em;
   text-transform: uppercase; color: var(--ink-faint);
 }
-.elapsed p { margin: 0; font-size: .98rem; color: var(--ink-soft); max-width: 26rem; }
+.elapsed p { margin: 0; font-size: 1.15rem; color: var(--ink-soft); max-width: 26rem; }
 .elapsed p b { color: var(--ink); }
 
 /* --- Sections -------------------------------------------------------------- */
@@ -208,18 +208,18 @@ section { margin-top: 3.2rem; }
 .sec-head { border-top: 2px solid var(--ink); padding-top: .7rem; margin-bottom: 1.1rem; }
 .sec-head .no {
   display: inline-block;
-  font-family: var(--mono); font-size: .75rem; font-weight: 600;
+  font-family: var(--mono); font-size: .88rem; font-weight: 600;
   letter-spacing: .14em; text-transform: uppercase;
   color: var(--on-accent); background: var(--accent); border-radius: 3px;
   padding: .2rem .5rem;
 }
 .sec-head h2 {
   font-family: var(--sans);
-  font-size: clamp(1.55rem, 4vw, 2.1rem); font-weight: 700;
+  font-size: clamp(1.82rem, 4.71vw, 2.47rem); font-weight: 700;
   margin: .6rem 0 .2rem; line-height: 1.15;
 }
 .sec-head p { margin: 0; color: var(--ink-soft); max-width: 46rem; }
-.lede { font-size: 1.16rem; }
+.lede { font-size: 1.36rem; }
 
 /* --- Person cards ---------------------------------------------------------- */
 .people { display: grid; grid-template-columns: 1fr; gap: 1.2rem; }
@@ -229,12 +229,12 @@ section { margin-top: 3.2rem; }
   padding: 1.4rem 1.4rem 1.1rem;
 }
 .person .role {
-  font-family: var(--mono); font-size: .72rem; letter-spacing: .14em;
+  font-family: var(--mono); font-size: .85rem; letter-spacing: .14em;
   text-transform: uppercase; color: var(--ink-faint);
 }
-.person h3 { font-size: 1.65rem; margin: .2rem 0 .1rem; line-height: 1.15; }
+.person h3 { font-size: 1.94rem; margin: .2rem 0 .1rem; line-height: 1.15; }
 .person .statusline {
-  font-family: var(--mono); font-size: .8rem; color: var(--accent);
+  font-family: var(--mono); font-size: .94rem; color: var(--accent);
   font-weight: 600; letter-spacing: .04em; margin-bottom: .9rem;
 }
 /* Photo frame: bordered, slightly rotated, mono caption. The image is
@@ -248,7 +248,7 @@ section { margin-top: 3.2rem; }
 }
 .photo-frame img { display: block; height: 300px; width: auto; filter: contrast(1.03); }
 .photo-frame figcaption {
-  font-family: var(--mono); font-size: .64rem; line-height: 1.45;
+  font-family: var(--mono); font-size: .75rem; line-height: 1.45;
   color: var(--ink-soft); padding-top: 5px;
 }
 @media (max-width: 699px) {
@@ -264,13 +264,13 @@ dl.facts .row {
   padding: .42rem 0; border-top: 1px dotted var(--line);
 }
 dl.facts dt {
-  font-family: var(--mono); font-size: .72rem; letter-spacing: .07em;
+  font-family: var(--mono); font-size: .85rem; letter-spacing: .07em;
   text-transform: uppercase; color: var(--ink-faint); padding-top: .28rem;
 }
-dl.facts dd { margin: 0; font-size: 1rem; }
-.src { font-family: var(--mono); font-size: .68rem; color: var(--ink-faint); letter-spacing: .02em; }
+dl.facts dd { margin: 0; font-size: 1.18rem; }
+.src { font-family: var(--mono); font-size: .8rem; color: var(--ink-faint); letter-spacing: .02em; }
 .flag {
-  display: inline-block; font-family: var(--mono); font-size: .66rem; font-weight: 600;
+  display: inline-block; font-family: var(--mono); font-size: .78rem; font-weight: 600;
   letter-spacing: .08em; text-transform: uppercase; padding: .12rem .45rem;
   border-radius: 3px; vertical-align: .14em;
 }
@@ -298,7 +298,7 @@ dl.facts dd { margin: 0; font-size: 1rem; }
 .photo-row figure:nth-child(2) { transform: rotate(-1.4deg); }
 .photo-row img { display: block; height: 420px; width: auto; filter: contrast(1.03); }
 .photo-row figcaption {
-  font-family: var(--mono); font-size: .64rem; line-height: 1.45;
+  font-family: var(--mono); font-size: .75rem; line-height: 1.45;
   color: var(--ink-soft); padding-top: 5px;
 }
 @media (max-width: 699px) { .photo-row img { height: 300px; } }
@@ -310,11 +310,11 @@ dl.facts dd { margin: 0; font-size: 1rem; }
   padding: 1.3rem 1.5rem; box-shadow: var(--shadow);
 }
 .record-quote blockquote {
-  margin: 0; font-size: clamp(1.25rem, 3.4vw, 1.6rem);
+  margin: 0; font-size: clamp(1.47rem, 4vw, 1.88rem);
   line-height: 1.4; font-style: italic; font-weight: 600;
 }
 .record-quote .attr {
-  font-family: var(--mono); font-size: .75rem; color: var(--ink-soft);
+  font-family: var(--mono); font-size: .88rem; color: var(--ink-soft);
   margin-top: .7rem; letter-spacing: .03em;
 }
 /* Plain blockquotes elsewhere get the same left rule, lighter. */
@@ -348,10 +348,10 @@ dl dd { margin: 0 0 0 1rem; }
 }
 .unknown-item .q {
   font-family: var(--mono); font-weight: 600; color: var(--unknown);
-  font-size: 1.05rem; line-height: 1.3;
+  font-size: 1.24rem; line-height: 1.3;
 }
-.unknown-item p { margin: 0; font-size: .97rem; }
-.unknown-item p b { display: block; font-size: 1rem; }
+.unknown-item p { margin: 0; font-size: 1.14rem; }
+.unknown-item p b { display: block; font-size: 1.18rem; }
 
 /* --- Gold warn box: the §7 unverified-family-material notice ------------- */
 .warn {
@@ -361,19 +361,19 @@ dl dd { margin: 0 0 0 1rem; }
 .warn h3 { margin-top: 0; }
 .warn ul { margin: .4rem 0 0; padding-left: 1.2rem; }
 .warn li { margin-bottom: .45rem; }
-.warn .fineprint { font-size: .92rem; color: var(--ink-soft); margin-top: .8rem; }
+.warn .fineprint { font-size: 1.08rem; color: var(--ink-soft); margin-top: .8rem; }
 
 /* --- Listings table: stacks into cards under 699px, no sideways scroll --- */
 .table-scroll { border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow); }
-table { border-collapse: collapse; width: 100%; font-size: .97rem; }
+table { border-collapse: collapse; width: 100%; font-size: 1.14rem; }
 th, td { text-align: left; padding: .75rem 1rem; border-top: 1px solid var(--line); vertical-align: top; }
 thead th {
-  border-top: none; font-family: var(--mono); font-size: .7rem;
+  border-top: none; font-family: var(--mono); font-size: .82rem;
   letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faint);
   background: var(--surface-2);
 }
-td .id { font-family: var(--mono); font-size: .85rem; font-weight: 600; }
-td p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
+td .id { font-family: var(--mono); font-size: 1rem; font-weight: 600; }
+td p { margin: 0; color: var(--ink-soft); font-size: 1.09rem; }
 @media (max-width: 699px) {
   /* Phone: stack each row into a card — no sideways scrolling. */
   .table-scroll table, .table-scroll tbody, .table-scroll tr, .table-scroll td { display: block; width: 100%; }
@@ -385,42 +385,42 @@ td p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
   /* First cell is the row label; the other cells get their column label
      from data-label (added in the HTML / build script). */
   .table-scroll td:first-child {
-    font-family: var(--mono); font-size: .72rem; font-weight: 600;
+    font-family: var(--mono); font-size: .85rem; font-weight: 600;
     letter-spacing: .07em; text-transform: uppercase; color: var(--ink-faint);
   }
   .table-scroll td[data-label]::before {
     content: attr(data-label); display: block;
-    font-family: var(--mono); font-size: .68rem; letter-spacing: .1em;
+    font-family: var(--mono); font-size: .8rem; letter-spacing: .1em;
     text-transform: uppercase; color: var(--ink-faint);
   }
 }
 
 /* --- Tip card: dark ink background, big mono phone, copy buttons --------- */
 .tip { background: var(--ink); color: var(--bg); padding: 1.7rem 1.6rem; margin-top: 1rem; }
-.tip h3 { color: var(--bg); font-size: 1.5rem; margin: 0 0 .4rem; }
+.tip h3 { color: var(--bg); font-size: 1.76rem; margin: 0 0 .4rem; }
 .tip p { color: inherit; opacity: .88; max-width: 40rem; }
 .tip .phone {
-  font-family: var(--mono); font-size: clamp(1.5rem, 5vw, 2.1rem);
+  font-family: var(--mono); font-size: clamp(1.76rem, 5.88vw, 2.47rem);
   font-weight: 600; letter-spacing: .02em; margin: .6rem 0;
 }
 .tip .phone a { color: inherit; text-decoration: none; border-bottom: 2px solid var(--accent); }
-.tip .addr { font-family: var(--mono); font-size: .88rem; line-height: 1.7; opacity: .92; }
+.tip .addr { font-family: var(--mono); font-size: 1.04rem; line-height: 1.7; opacity: .92; }
 .tip .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.1rem; }
 .tip button, .tip a.btn {
-  font-family: var(--mono); font-size: .82rem; font-weight: 600; letter-spacing: .04em;
+  font-family: var(--mono); font-size: .96rem; font-weight: 600; letter-spacing: .04em;
   background: transparent; color: inherit; border: 1.5px solid currentColor; border-radius: 4px;
   padding: .6rem 1rem; cursor: pointer; text-decoration: none;
   display: inline-flex; align-items: center; min-height: 2.75rem;
 }
 .tip button:hover, .tip a.btn:hover { opacity: .75; }
-.tip .note { font-size: .9rem; margin-top: 1rem; }
-.copy-feedback { font-family: var(--mono); font-size: .8rem; min-height: 1.2em; margin-top: .5rem; }
+.tip .note { font-size: 1.06rem; margin-top: 1rem; }
+.copy-feedback { font-family: var(--mono); font-size: .94rem; min-height: 1.2em; margin-top: .5rem; }
 
 /* --- Sources list with mono "verified" tags ------------------------------- */
-.sources { font-size: .95rem; }
+.sources { font-size: 1.12rem; }
 .sources li { margin-bottom: .55rem; }
 .sources .verified {
-  font-family: var(--mono); font-size: .68rem; font-weight: 600;
+  font-family: var(--mono); font-size: .8rem; font-weight: 600;
   letter-spacing: .07em; text-transform: uppercase; color: #9cc493;
 }
 
@@ -434,12 +434,12 @@ td p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
 .layout > main { min-width: 0; }
 .toc {
   position: sticky; top: 1.5rem; align-self: start;
-  font-family: var(--mono); font-size: .8rem; line-height: 1.5;
+  font-family: var(--mono); font-size: .94rem; line-height: 1.5;
   padding-top: 3.2rem;
 }
 .toc p {
   margin: 0 0 .6rem; font-weight: 600; letter-spacing: .1em;
-  text-transform: uppercase; font-size: .72rem; color: var(--ink-faint);
+  text-transform: uppercase; font-size: .85rem; color: var(--ink-faint);
 }
 .toc ul { list-style: none; padding: 0; margin: 0; }
 .toc li { margin: 0 0 4px; }
@@ -459,7 +459,7 @@ td p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
 /* --- Footer: 3px double top rule, mono small text -------------------------- */
 footer {
   margin-top: 3.5rem; border-top: 3px double var(--line-strong); padding-top: 1.1rem;
-  font-family: var(--mono); font-size: .76rem; color: var(--ink-faint);
+  font-family: var(--mono); font-size: .89rem; color: var(--ink-faint);
   line-height: 1.8; letter-spacing: .02em;
 }
 footer p { margin: 0 0 .4rem; }
