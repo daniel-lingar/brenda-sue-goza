@@ -109,12 +109,14 @@ img { display: block; max-width: 100%; height: auto; }
 .site-nav a:hover { text-decoration: underline; }
 
 /* --- Hero ----------------------------------------------------------------- */
-/* Poster hero: the faces first, then the name. Centred, so the first
-   screen reads like a missing-persons poster, not a document header.
+/* Hero: the name first, then the faces — the title is the first big thing
+   on the page, the photos support it. Centred, so the first screen reads
+   like a missing-persons case file, not a document header.
    Caption trick: width:0 + min-width:100% keeps the caption from setting
    the figure's width (Christopher's long caption ran ~726px and pushed
    the second photo below the first). The figure sizes to its photo;
-   the caption wraps to that width. Same cause as the .photo-row cap. */
+   the caption wraps to that width. Same cause as the .photo-row cap.
+   Photos sit straight and level — a case file, not a scrapbook. */
 .hero { padding: 2.2rem 0 1.6rem; position: relative; text-align: center; }
 .hero-photos {
   display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center;
@@ -122,9 +124,8 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .hero-photos figure {
   margin: 0; background: var(--surface-2); border: 1px solid var(--line-strong);
-  padding: 8px 8px 6px; transform: rotate(-1.2deg); box-shadow: var(--shadow);
+  padding: 8px 8px 6px; box-shadow: var(--shadow);
 }
-.hero-photos figure:nth-child(2) { transform: rotate(1.2deg); }
 .hero-photos img { display: block; height: 340px; width: auto; filter: contrast(1.03); }
 .hero-photos figcaption {
   width: 0; min-width: 100%;
