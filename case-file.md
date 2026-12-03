@@ -22,10 +22,10 @@
 | **Sex / race** | Female, White / Caucasian | Male infant, white |
 | **Height / weight** | 5'4" (64"), 120 lb | 2'8", 25 lb |
 | **Hair / eyes** | Black hair, brown eyes | Hair unknown or completely bald (NCIC wording); eyes unknown |
-| **Distinctive features** | None recorded | None recorded |
+| **Distinctive features** | Moles — cheek (face), nonspecific (Arkansas Never Forgotten state record; see §2) | None recorded |
 | **Status** | Still listed missing | Still listed missing, under his own separate open record |
 | **NamUs number** | **MP73810** | None found |
-| **State record** | Arkansas Never Forgotten (number not separately stated in the sources read) | Arkansas Never Forgotten **record 84** |
+| **State record** | Arkansas Never Forgotten **[record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza)** | Arkansas Never Forgotten **record 84** |
 | **Sheriff's case** | **A011-080** (per NamUs; unverified with JCSO; Doe Network records it as N/A). Note: the readable copy of the NamUs record shows the agency-number field blank and the case owner as SVU Detective Jennifer McLemore, not "Lt." Christopher's record drops the hyphen: A011080 | Same case number |
 | **Agency** | Johnson County Sheriff's Office | Same |
 
@@ -56,11 +56,15 @@
 - **Hair colour:** Black. Head / body / facial hair description: none entered ("--").
 - **Left eye colour:** Brown. **Right eye colour:** Brown. Eye description: none entered.
 - **Distinctive physical features:** No Information Entered.
-- **Correction 30 November 2026:** the §1 table previously listed "Mole on cheek (state record)". Removed — NamUs Distinctive Physical Features says "No Information Entered", and the family does not recognise a mole on Brenda. The state-record attribution was never verified.
+- **Correction 2 December 2026:** the §1 table listed "None recorded" for Brenda's distinctive features. That was wrong. Her Arkansas Never Forgotten state record (record 189, checked live 2 December 2026) lists "Moles - Cheek (face), nonspecific" under Identifying Features — see the screenshot below. The record was previously numbered 192; the site renumbered its records, and the old ID 192 now shows a different person — the same renumbering that moved Christopher's record 86 → 84. NamUs Distinctive Physical Features still says "No Information Entered", and the family does not recognise a mole on Brenda. The two sources disagree; this page reports what each source says without settling it.
 - **Clothing and accessories:** No Information Entered.
 - **Transportation:** No Information Entered.
 - **NamUs case created:** 22 September 2020 (CrimeWatchers copy of the NamUs record; no source was found for 21 September.)
 - **Circumstances of disappearance, verbatim, the full text:** "Brenda and her infant son disappeared from their residence in December of 1975."
+
+![Brenda Sue Goza's Arkansas Never Forgotten record (record 189), captured 2 December 2026](images/brenda-goza-state-record-189-screenshot-2026-12-02.png)
+
+*Brenda Sue Goza's Arkansas Never Forgotten record ([record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza)), captured 2 December 2026 — "Identifying Features: Moles - Cheek (face), nonspecific." Live record: https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza*
 
 ### What the NamUs page does NOT show
 
@@ -216,6 +220,7 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 
 - NamUs, Missing Person / NamUs #MP73810, Brenda Sue Goza — direct read, 29 Nov 2026. https://www.namus.gov/MissingPersons/Case#/73810
 - NamUs missing-persons search, Legal Last Name "Goza" — direct read, 29 Nov 2026. https://www.namus.gov/MissingPersons/Search (5 hits: MP73810, MP136470, MP39373, MP29044, MP34737)
+- Arkansas Never Forgotten (state missing-persons site) — Brenda Sue Goza, record 189, checked live 2 Dec 2026. Lists "Moles - Cheek (face), nonspecific" under Identifying Features; screenshot in §2. Site is JavaScript-rendered and frequently blocks external fetches.
 - Arkansas Never Forgotten (state missing-persons site) — Christopher Adam Goza, record 84, checked live 2 Dec 2026. Site is JavaScript-rendered and frequently blocks external fetches.
 - Doe Network, case 4130DFAR (Brenda Sue Goza) — verified real, 28 Nov 2026.
 - The Charley Project, Brenda Sue Goza — https://charleyproject.org/case/brenda-sue-goza — last updated 24 July 2022.

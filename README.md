@@ -23,7 +23,7 @@ This repository is the public case file, built from verified records only. See [
 | Hair / eyes | Black hair, brown eyes | Hair unknown; eyes unknown |
 | Status | Still listed missing | Still listed missing, under his own separate open record |
 | NamUs | **MP73810** | None found |
-| State record | Arkansas Never Forgotten | Arkansas Never Forgotten **record 84** |
+| State record | Arkansas Never Forgotten **record 189** | Arkansas Never Forgotten **record 84** |
 | Sheriff's case | **A011-080** (NamUs; unverified with JCSO; Doe Network: N/A) | Same case number |
 
 ## The record, in one sentence
@@ -50,6 +50,6 @@ Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 728
 
 ## Sources
 
-NamUs MP73810 (direct read 29 Nov 2026) · Arkansas Never Forgotten, record 84 (checked live 2 Dec 2026) · Doe Network 4130DFAR · Charley Project · Missing Persons Map · CrimeWatchers. Full source list in [the full case file](case-file.md).
+NamUs MP73810 (direct read 29 Nov 2026) · Arkansas Never Forgotten, Brenda record 189 and Christopher record 84 (checked live 2 Dec 2026) · Doe Network 4130DFAR · Charley Project · Missing Persons Map · CrimeWatchers. Full source list in [the full case file](case-file.md).
 
 *Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026. Built from verified records only.*
