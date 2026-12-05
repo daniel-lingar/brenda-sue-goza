@@ -2,29 +2,48 @@ Compiled by Daniel Lingar from independent public-record research. This is not a
 
 # Brenda Sue Goza — Case File
 ## Missing persons, Johnson County, Arkansas — Case A011-080
-### Built from verified records only · 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026
-### Public edition — family material labelled unverified (§9)
+### Built from verified records only · 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026; redesigned December 2026
+### Public edition — family material labelled unverified research (§06)
 
 **Scope.** This file is the public case record for Brenda Sue Goza and her infant son Christopher Adam Goza, both missing from Clarksville, Arkansas, since 7 December 1975. It is built only from what has been verified in the public record.
 
-**What is withheld, and why.** No record in NamUs, the Charley Project, Doe Network, or the state missing-persons records names a husband or partner, the father of the child, other children, parents, siblings, or any family member. Family research is therefore kept in its own clearly labelled section (§9) as unverified material, not case-record fact. Nothing in §9 is stated as proven.
+**What is withheld, and why.** No record in NamUs, the Charley Project, Doe Network, or the state missing-persons records names a husband or partner, the father of the child, other children, parents, siblings, or any family member. Family research is therefore kept in its own clearly labelled section (§06) as unverified material, not case-record fact. Nothing in the unverified research section is stated as proven.
 
 **Evidence rule.** NamUs, the state record (Arkansas Never Forgotten), Doe Network, and the Charley Project are kept separate by source. A claim is stated as fact only when the source named for it actually says it. Conflicts are shown, not settled by picking one.
 
+## Contents
+
+- [01 · Case Overview](#01-case-overview)
+- [02 · Brenda Sue Goza — Individual Profile](#02-brenda-sue-goza--individual-profile)
+- [03 · Christopher Adam Goza — Individual Profile](#03-christopher-adam-goza--individual-profile)
+- [04 · Disappearance and Historical Timeline](#04-disappearance-and-historical-timeline)
+- [05 · Official Missing-Person Records](#05-official-missing-person-records)
+- [06 · Family History and Genealogical Research](#06-family-history-and-genealogical-research)
+- [07 · Historical Research and Public Records](#07-historical-research-and-public-records)
+- [08 · Locations, Properties, and Geographic Research](#08-locations-properties-and-geographic-research)
+- [09 · Investigative Leads and Reported Information](#09-investigative-leads-and-reported-information)
+- [10 · Conflicting Information and Record Discrepancies](#10-conflicting-information-and-record-discrepancies)
+- [11 · Unanswered Questions](#11-unanswered-questions)
+- [12 · Source Documentation and References](#12-source-documentation-and-references)
+
 ---
 
-## §1 — The Case
+## §01 — Case Overview
+
+Two people, one date, one agency, one case number.
+
+**OFFICIAL RECORD**
 
 | | Brenda Sue Goza | Christopher Adam Goza |
 |---|---|---|
 | **Missing since** | Sunday, 7 December 1975 | Sunday, 7 December 1975 |
 | **Missing from** | Clarksville, Arkansas 72830, Johnson County — from their residence | Same |
-| **Age then** | 18 (NamUs / state record); 21 in Charley Project and Doe Network listings, see §4 | About 1 year |
+| **Age then** | 18 (NamUs / state record); 21 in Charley Project and Doe Network listings, see §05 | About 1 year |
 | **Current age listed** | 69 | 52 (state record; implies birth c. 1974) |
 | **Sex / race** | Female, White / Caucasian | Male infant, white |
 | **Height / weight** | 5'4" (64"), 120 lb | 2'8", 25 lb |
 | **Hair / eyes** | Black hair, brown eyes | Hair unknown or completely bald (NCIC wording); eyes unknown |
-| **Distinctive features** | Moles — cheek (face), nonspecific (Arkansas Never Forgotten state record; see §2) | None recorded |
+| **Distinctive features** | Moles — cheek (face), nonspecific (Arkansas Never Forgotten state record; see §02) | None recorded |
 | **Status** | Still listed missing | Still listed missing, under his own separate open record |
 | **NamUs number** | **MP73810** | None found |
 | **State record** | Arkansas Never Forgotten **[record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza)** | Arkansas Never Forgotten **record 84** |
@@ -35,17 +54,19 @@ Compiled by Daniel Lingar from independent public-record research. This is not a
 
 ---
 
-## §2 — The Missing
+---
+
+## §02 — Brenda Sue Goza — Individual Profile
+
+The mother. A separate missing person, with her own record.
+
+**OFFICIAL RECORD**
 
 Two people, two open records. Christopher Adam Goza, infant son of Brenda Sue Goza, disappeared with her on 7 December 1975. He is still listed missing under his own separate open record — this is the central correction to retellings that say only "it is unclear whether the son was ever located."
 
 ![Brenda Sue Goza, circa 1975](images/brenda-goza-c1975.png)
 
 *Brenda Sue Goza, circa 1975. Photo: The Charley Project.*
-
-![Christopher Adam Goza as an infant](images/christopher-goza-c1975.jpg)
-
-*Christopher Adam Goza as an infant, in a red-and-white striped outfit. Photo: Arkansas Never Forgotten, record 84.*
 
 ### Brenda Sue Goza — the mother
 
@@ -59,6 +80,20 @@ Two people, two open records. Christopher Adam Goza, infant son of Brenda Sue Go
 
 *Brenda Sue Goza's Arkansas Never Forgotten record ([record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza)), captured 2 December 2026 — "Identifying Features: Moles - Cheek (face), nonspecific." Live record: https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza*
 
+> **Full record.** The complete NamUs record for Brenda, the state record, and every conflict in it are set out in full in §05 Official Missing-Person Records. Her age and date-of-birth position are summarised in the discrepancies register in §10.
+
+---
+
+## §03 — Christopher Adam Goza — Individual Profile
+
+The son. A separate missing person, with his own record — not an incidental detail in his mother's case.
+
+**OFFICIAL RECORD**
+
+![Christopher Adam Goza as an infant](images/christopher-goza-c1975.jpg)
+
+*Christopher Adam Goza as an infant, in a red-and-white striped outfit. Photo: Arkansas Never Forgotten, record 84.*
+
 ### Christopher Adam Goza — the son
 
 - **Age then:** about 1 year. **Current age listed:** 52 (state record; implies birth c. 1974).
@@ -69,24 +104,34 @@ Two people, two open records. Christopher Adam Goza, infant son of Brenda Sue Go
 
 ---
 
-## §3 — Timeline
-
-Case events only, each dated. Gaps are marked as gaps — they are holes in the public record, not findings.
-
-- **7 December 1975** — Brenda Sue Goza, 18, and her infant son Christopher disappear from their residence in Clarksville, Johnson County, Arkansas. NamUs gives the circumstances in one sentence: "Brenda and her infant son disappeared from their residence in December of 1975."
-- **1975–2020 — GAP.** No public record of this case from these years has been found. What happened between the disappearance and the creation of the NamUs case is not in the public record.
-- **22 September 2020** — NamUs case MP73810 created (CrimeWatchers copy of the NamUs record; no source was found for 21 September).
-- **24 July 2022** — Charley Project case page last updated; the middle name "Sue" was added.
-- **15 May 2025** — Crime Solvers Central blog post about the case. Its characterisations are uncited narrative with no named source (see §4).
-- **28–29 November 2026** — Direct reads of the NamUs page, the state records, and the secondary listings. Christopher's separate open state record is found (record 86 at the time) — the correction to retellings that say only "it is unclear whether the son was ever located."
-- **29 November 2026** — Arkansas State Archives newspaper search requested (Johnson County Graphic, December 1975 through spring 1976); no reply had arrived as of 2 December 2026.
-- **2 December 2026** — Live re-checks of the state records: Brenda's record is now 189 (was 192), Christopher's is 84 (was 86) — the site renumbered its records, and the old IDs now show different cases. Brenda's record 189 lists "Moles - Cheek (face), nonspecific" under Identifying Features, verified from a screenshot (see §2).
+> **Full record.** Christopher's own state record is set out in full in §05 Official Missing-Person Records. No NamUs number for him has been found; none is invented here.
 
 ---
 
-## §4 — The Evidence
+## §04 — Disappearance and Historical Timeline
+
+Case events only, each dated. Gaps are marked as gaps — they are holes in the public record, not findings.
+
+**OFFICIAL RECORD**
+
+- **7 December 1975 — Dated event.** Brenda Sue Goza, 18, and her infant son Christopher disappear from their residence in Clarksville, Johnson County, Arkansas. NamUs gives the circumstances in one sentence: "Brenda and her infant son disappeared from their residence in December of 1975."
+- **1975–2020 — GAP. Gap in the public record.** No public record of this case from these years has been found. What happened between the disappearance and the creation of the NamUs case is not in the public record.
+- **22 September 2020 — Dated event.** NamUs case MP73810 created (CrimeWatchers copy of the NamUs record; no source was found for 21 September).
+- **24 July 2022 — Dated event.** Charley Project case page last updated; the middle name "Sue" was added.
+- **15 May 2025 — Dated event.** Crime Solvers Central blog post about the case. Its characterisations are uncited narrative with no named source (see §05).
+- **28–29 November 2026 — Dated event.** Direct reads of the NamUs page, the state records, and the secondary listings. Christopher's separate open state record is found (record 86 at the time) — the correction to retellings that say only "it is unclear whether the son was ever located."
+- **29 November 2026 — As stated — 2 December 2026.** Arkansas State Archives newspaper search requested (Johnson County Graphic, December 1975 through spring 1976); no reply had arrived as of 2 December 2026.
+- **2 December 2026 — Dated event.** Live re-checks of the state records: Brenda's record is now 189 (was 192), Christopher's is 84 (was 86) — the site renumbered its records, and the old IDs now show different cases. Brenda's record 189 lists "Moles - Cheek (face), nonspecific" under Identifying Features, verified from a screenshot (see §02).
+
+No event has been added to fill a gap. The 45-year gap between 1975 and 2020 is the absence of public record found so far, not a finding that nothing happened.
+
+---
+
+## §05 — Official Missing-Person Records
 
 What each source says, kept separate by source. A claim is stated as fact only when the source named for it actually says it. Conflicts are shown, not settled by picking one.
+
+**OFFICIAL RECORD**
 
 ### Verified from NamUs, direct read 29 November 2026
 
@@ -103,11 +148,10 @@ What each source says, kept separate by source. A claim is stated as fact only w
 - **Hair colour:** Black. Head / body / facial hair description: none entered ("--").
 - **Left eye colour:** Brown. **Right eye colour:** Brown. Eye description: none entered.
 - **Distinctive physical features:** No Information Entered.
-- **Correction 2 December 2026:** the §1 table listed "None recorded" for Brenda's distinctive features. That was wrong. Her Arkansas Never Forgotten state record (record 189, checked live 2 December 2026) lists "Moles - Cheek (face), nonspecific" under Identifying Features — see §2. The record was previously numbered 192; the site renumbered its records, and the old ID 192 now shows a different person — the same renumbering that moved Christopher's record 86 → 84. NamUs Distinctive Physical Features still says "No Information Entered", and the family does not recognise a mole on Brenda. The two sources disagree; this page reports what each source says without settling it.
+- **Correction 2 December 2026:** the §01 table listed "None recorded" for Brenda's distinctive features. That was wrong. Her Arkansas Never Forgotten state record (record 189, checked live 2 December 2026) lists "Moles - Cheek (face), nonspecific" under Identifying Features — see §02. The record was previously numbered 192; the site renumbered its records, and the old ID 192 now shows a different person — the same renumbering that moved Christopher's record 86 → 84. NamUs Distinctive Physical Features still says "No Information Entered", and the family does not recognise a mole on Brenda. The two sources disagree; this page reports what each source says without settling it.
 - **Clothing and accessories:** No Information Entered.
 - **Transportation:** No Information Entered.
 - **NamUs case created:** 22 September 2020 (CrimeWatchers copy of the NamUs record; no source was found for 21 September.)
-- **Circumstances of disappearance, verbatim, the full text:** "Brenda and her infant son disappeared from their residence in December of 1975."
 
 ### What the NamUs page does NOT show
 
@@ -132,7 +176,7 @@ No Christopher Goza appears in these results. That is a NamUs-search result only
 
 - Christopher Adam Goza, infant son of Brenda Sue Goza, disappeared with her on 7 December 1975. He is **still listed missing under his own separate open record** — this is the central correction to retellings that say only "it is unclear whether the son was ever located."
 - **His record:** Arkansas Never Forgotten, **record 84**, same date, same agency, same sheriff's case number **A011080** (no hyphen), checked live on the Arkansas Never Forgotten site on 2 December 2026. The site renumbered its records: the old ID 86 now shows a different case. The detail page displays his name as "Christopher Adam Goza" — that display is the source for the middle name Adam. That site is JavaScript-rendered and frequently blocks or fails to load for external fetches; a failed load is not evidence against the record.
-- **His description (state record):** male infant, white, about 1 year old, 2'8", 25 lb. Eyes unknown; hair unknown or completely bald (NCIC wording). Current age listed: 52, implying birth c. 1974. His photograph (shown in §2) is from the state record: an infant in a red/white striped outfit, held by a partially visible adult. NamUs carries no photograph of Christopher — its MP73810 images are both of Brenda.
+- **His description (state record):** male infant, white, about 1 year old, 2'8", 25 lb. Eyes unknown; hair unknown or completely bald (NCIC wording). Current age listed: 52, implying birth c. 1974. His photograph (shown in §02) is from the state record: an infant in a red/white striped outfit, held by a partially visible adult. NamUs carries no photograph of Christopher — its MP73810 images are both of Brenda.
 - **No NamUs number and no NCMEC listing for Christopher was found.** The NamUs Goza search of 29 November 2026 also returns no Christopher. Do not invent a NamUs number for him.
 
 ### What secondary sources add — and where they conflict
@@ -168,204 +212,17 @@ Characterisations in the 15 May 2025 Crime Solvers Central blog — "devoted to 
 
 ---
 
-## §5 — Persons of Interest
-
-One name only. No record names any other person of interest, suspect, or theory in this case — see "Why not" below.
-
-### Gary Goza
-
-#### Why
-
-- He was Brenda's husband — by family confirmation (30 November 2026). No marriage record has yet been retrieved to confirm it on paper.
-- He was 19 in December 1975 (born March 1956, per a data-broker listing — a data-broker record, not a verified identity record).
-- He was the closest person to her. A husband is the person any investigation asks about first.
-- Public suspicion: Gary is the person members of the public most often name as a suspect in online discussion, and "Gary is who people think did it" (2 December 2026). That is suspicion, not a finding.
-
-#### Why not
-
-- No record — NamUs, the state record, the Charley Project, or the Doe Network — names any suspect, person of interest, or theory at all.
-- No source states foul play was or was not suspected.
-- No witness, no statement, and no physical evidence pointing at Gary — or at anyone — has been found in any source read so far.
-- Detectives have questioned the family over the years (family account, 30 November 2026). Being questioned as family is not the same as being named a suspect — no record names Gary as a suspect.
-- Claims that Gary later had Brenda legally declared dead so he could remarry are unverified rumor: no public record of a declaration of death or remarriage by Gary was found.
-- No source supports a cover-up claim, and no public evidence of misconduct or foul play was found.
-
-**Bottom line:** the case against Gary in the public record is two lines — husband, and public suspicion. Everything else in the record points the other way: nothing names him, nothing accuses him, and nothing establishes that a crime was committed at all. Do not treat suspicion as a finding.
+> "Brenda and her infant son disappeared from their residence in December of 1975."
+>
+> — Circumstances of disappearance, verbatim, the full text: NamUs MP73810
 
 ---
 
-## §6 — Open Questions
+## §06 — Family History and Genealogical Research
 
-Everything below is a question the public record does not answer — not a gap in this page. Each one needs a record, a witness, or a document to close it.
+Four generations of the Goza family, built only from the records named at the end of this section. Where a link is not proven, this section says so in the same line.
 
-1. **Who reported them missing, and when?** No reporter and no report date appear in any source found. The sheriff's file has not been seen — confirming A011-080 directly with the Johnson County Sheriff's Office is the way to ask whether the file names a reporter, a report date, or a residence address.
-2. **Where did they live?** No street address is publicly listed in any source found. (No 1975 residence address; the §9 parcels are undated data-broker links.)
-3. **What was left behind at the residence?** No inventory in any source.
-4. **Was a vehicle involved?** NamUs Transportation: No Information Entered; no vehicle is named anywhere.
-5. **What time of day did they disappear? Who last saw her? What was she wearing?** NamUs: Clothing and Accessories: No Information Entered. No last person to see her is named anywhere.
-6. **Was foul play involved — or not?** No source states foul play was or was not suspected. There is no finding either way.
-7. **Was there a search? Where, and what did it find?** No search, search area, or search result appears in any source found.
-8. **When was Brenda born?** Age is settled at 18 (NamUs and the state record), but no date of birth is published in any verified record read so far. A birth certificate would settle it. Do not use a family-tree date as settled.
-9. **Was Gary Goza Brenda's husband on paper?** The marriage is family-confirmed (30 November 2026), but no marriage record has yet been retrieved. The marriage index (1973–75) and the declaration-of-death file remain the targets. Remarriage timing is unknown: no public record of a declaration of death or remarriage by Gary was found.
-10. **Why does the state record list a mole that NamUs does not?** Brenda's Arkansas Never Forgotten record (189) lists "Moles - Cheek (face), nonspecific" under Identifying Features; NamUs Distinctive Physical Features says "No Information Entered"; the family does not recognise a mole on Brenda. The sources disagree and the disagreement is not settled.
-11. **Why do the Charley Project and Doe Network say 21 when NamUs and the state record say 18?** The "21" appears in both listings and propagated through aggregators, Facebook, and the Websleuths thread title. An older copy of the NamUs record itself also carried 21. The current NamUs figure is 18.
-12. **Does Christopher have a NamUs entry under a different spelling?** He has a state record (84) but no NamUs MP number found. Check whether NamUs ever carried a separate Christopher entry, and whether the sheriff's file treats the two as one case or two.
-13. **Are MP10072, MP10215, and 22-00629 legacy duplicates of MP73810?** They look like duplicate or legacy / aggregator numbers for the same case, not second cases — but that has not been confirmed with NamUs or the state.
-14. **What did the Johnson County Graphic report in December 1975 through spring 1976?** A newspaper search was requested from the Arkansas State Archives on 29 November 2026; no reply had arrived as of 2 December 2026. The newspaper record is the best remaining chance of primary detail on the disappearance itself.
-
-**Local comparison only — no link implied:** Paulette T. Cosolo (Johnson County, 24 August 1989) was discovered missing when her young son woke and could not find her; her purse and money were left behind. Her body was found 26 August 1989 near Lake Ludwig; she had been shot multiple times (Arkansas State Police cold case 74-503-89). The comparison shows how much more detail a documented case can carry. It does not imply any link to the Goza case.
-
----
-
-## §7 — The Judge
-
-Felix Dotson Goza Sr. — Chancellor of the Fifteenth Chancery Circuit — and his son Felix D. Goza Jr. are shown here because the family they belonged to is part of this case's story. What follows is verified from court records, the Arkansas Secretary of State's *Historical Report* (2008), and gravestone reads — research completed 2–3 December 2026. Where the record conflicts or runs out, this section says so.
-
-### Felix Dotson Goza Sr. — the judge
-
-Born 30 December 1889, Donaldson, Hot Spring County — as read from his gravestone (Arkansas Gravestones #418571); his birth is not verified from a primary record. He was Gary Goza's grandfather — **not** Brenda's father-in-law. He died in September 1960, fifteen years before Brenda and Christopher went missing. Do not conflate the judge (Felix Sr.) with the treasurer (Felix D. Goza Jr.) — two different men, two generations.
-
-| Office | Dates |
-|---|---|
-| **Circuit Clerk, Hot Spring County** | 1925–1926 |
-| **County Judge (County & Probate Judge), Hot Spring County** | 1929–1932 |
-| **Attorney, Malvern** | Documented as counsel 1936–1943 |
-| **Arkansas House of Representatives, Hot Spring County, 57th General Assembly** | 10 January–10 March 1949 |
-| **Chancellor, Fifteenth Chancery Circuit (Saline, Grant, and Hot Spring counties)** | 1955–1960 |
-
-**Correction, 2 December 2026:** this file previously listed the wrong years for both offices. Both were wrong — they came from misreading the Secretary of State's *Historical Report* county-officials table, which lists the term *before* the name. Correctly read, those years belonged to F. B. Goza (Circuit Clerk, 1927 and 1928) and S. E. Henry (County Judge, 1933 and 1934). The correction also settles an old puzzle: Goza signed a lease approval on 8 July 1929 as "County & Probate Judge" (*McMillan v. Malvern Gravel Co.*, 136 F. Supp. 567) because he *was* County Judge in 1929.
-
-**Death — date unresolved, place and cause unverified.** He died in September 1960, in office as Chancellor — he was on the bench as late as 25 August 1960, and Ted Donham was appointed to succeed him on 15 September 1960. The exact day is not settled: *Hyder v. Newcomb*, 352 S.W.2d 826 (Ark. 1962), says he died 7 September 1960; his gravestone as read (Arkansas Gravestones #418571, Shadowlawn Cemetery, Malvern) and the *Saline Courier* Obituary Index say 9 September 1960 (obituary 15 September 1960). Do not settle 7 vs 9 September. No obituary text or death certificate has been found, so the place and cause of death are not verified — do not state either.
-
-### His record as Chancellor — what the appeals show
-
-No legislation, committee assignment, or vote of his from the 1949 House session was found. As Chancellor, his decisions were routinely appealed, with mixed outcomes. Nothing of his was identified as a landmark decision, and nothing is named for him.
-
-- *McGuire v. Wallis*, 330 S.W.2d 714 (11 Jan 1960, Hot Spring Chancery) — **reversed** (adverse possession between cotenants; his finding held contrary to the weight of the evidence).
-- *Mabry v. Covington*, 337 S.W.2d 643 (30 May 1960, Saline Chancery) — affirmed (constructive trust).
-- *Green v. Green*, 341 S.W.2d 41 (12 Dec 1960, Saline Chancery) — affirmed in part / reversed in part (child support).
-- *Terry, Admx. v. Burks* (Hot Spring Chancery) — affirmed (partnership accounting).
-- *Harris v. Harris* (Saline Chancery) — affirmed.
-- *Naylor v. Goza, Judge*, 338 S.W.2d 923 (10 Oct 1960) — mandamus to compel him to reduce oral rulings to writing; writ denied after his death.
-- *Hyder v. Newcomb* — his most consequential posthumous case, about the decree he pronounced on 25 August 1960 but never signed.
-
-These outcomes are the appellate court's, not a personal accomplishment. The only documented fraternal fact is his name in the Grand Lodge of Arkansas Masonic death-records index — no lodge, office, or date. Burial: Shadowlawn Cemetery, Hot Spring County.
-
-### Felix D. Goza Jr. — the treasurer, not a judge
-
-Felix D. Goza Jr. was the son of Felix Dotson Goza Sr. and the father of Gary Goza, David Goza, and Sharon Wheeler (*Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149). He was **not** a judge — he held no judgeship. His first name is settled as Felix from his gravestone (Oakland Memorial Cemetery, Johnson County — military marker #735459 and shared double stone #735462, both reading "Felix D. Goza, Oct 26, 1929 – Oct 11, 1989," US Navy, Masonic emblem). The earlier "Franklin" came only from the Grand Lodge Masonic Death Records index and has no support anywhere else — do not use Franklin. What the "D" stands for is not stated on the stone.
-
-- **Born:** 26 October 1929, Malvern. **Died:** October 1989 — the stones as read say 11 October; SSDI and the compiled genealogy say 15 October. Do not settle 11 vs 15 October until the stone is re-read from a photo.
-- **Johnson County Treasurer, documented 1982–83 only** (*Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95, 1983). Whether he held the office in 1975 is **not** verified.
-- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
-- "Never left Johnson County" is a family account — and loose: he was born in Malvern, so he came to Johnson County and stayed.
-- **Burial:** Oakland Memorial Cemetery, Johnson County.
-
-### Do not confuse them with these men
-
-- Felix Dotson "Dot" Goza of Union County (29 December 1896 – 5 February 1979, wife Eva) is a **different man** — not the Chancellor who died in 1960.
-- Franklin D. R. Goza (26 July 1932 – 7 February 1994, Marine 1LT, Korea) is a **different man**.
-- F. B. Goza — Hot Spring County Circuit Clerk in 1927 and 1928 — is a **different Goza**; his term was misattributed to Felix Sr. by the table misreading corrected above.
-- S. E. Henry — Circuit Clerk 1921–1925 and County Judge in 1933 and 1934 — is **not** a Goza; both of his terms were misattributed to Felix Sr. by the same misreading.
-
----
-
-## §8 — Why It Don't Add Up
-
-Six mismatches, each stated with its evidence. Nothing here is speculation — each one is a fact about the record that does not sit right, and none of them is settled.
-
-1. **The judge was dead fifteen years before they went missing.** Felix Dotson Goza Sr. died in September 1960. Brenda and Christopher went missing on 7 December 1975 — fifteen years and three months later. Whatever prominence he held — Chancellor, state representative, county judge — it cannot explain anything about a disappearance that happened a decade and a half after his death. He was Gary's grandfather, not Brenda's father-in-law, and he died in a different county.
-2. **Her age is 18 in two records and 21 in two others.** NamUs and the state record say 18 in December 1975. The Charley Project and Doe Network say 21. An older copy of the NamUs record itself also carried 21. The current NamUs figure is 18 — but the wrong number is the one that spread through aggregators, Facebook, and the Websleuths thread title.
-3. **The state record lists a mole that NamUs does not — and the family does not recognise.** Brenda's Arkansas Never Forgotten record (189) lists "Moles - Cheek (face), nonspecific" under Identifying Features. NamUs Distinctive Physical Features says "No Information Entered." The family does not recognise a mole on Brenda. Three accounts of the same woman, and they do not agree on her face.
-4. **The case sat with almost no public record for 45 years.** Brenda and Christopher disappeared in December 1975. The NamUs case was not created until 22 September 2020. Nothing in the public record covers the 45 years in between — no report, no search, no update, no statement.
-5. **The son's own open record was unknown to retellings until November 2026.** For years, every retelling said only "it is unclear whether the son was ever located." Christopher has his own separate open record — Arkansas Never Forgotten record 84, same date, same agency, same case number — and it was not found until the research behind this file in November 2026.
-6. **The marriage is confirmed by family but not on paper.** Gary and Brenda were married — family confirmation, 30 November 2026. No marriage record has yet been retrieved, no declaration-of-death file has been found, and the remarriage timing is unknown. The central relationship in this case rests on a family's word, not a document.
-
----
-
-## §9 — UNVERIFIED family material — separate from the case record
-
-*Everything in this section is secondary information only. It does not appear in NamUs, Charley Project, Doe Network, or the state missing-person records. Nothing here is case-record fact. Do not move any of it into §§1–8 without a primary record.*
-
-### Gary Goza — husband, family-confirmed; paper record still outstanding
-
-- Gary Goza is the son of Felix D. Goza Jr.: *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149, states "F.D. Goza, Jr., had three children, appellants David Goza, Gary Goza, and Sharon Wheeler."
-- Gary Goza is Brenda Sue Goza's husband by family confirmation (30 November 2026): Gary and Brenda *were* married. No marriage record has yet been retrieved to confirm it on paper — the marriage index (1973–75) and the declaration-of-death file remain the targets. Martha Ann Goza's 2008 obituary names "Gary Goza (wife Brenda, Clarksville)" — the first published record naming a wife Brenda for Gary — but gives no maiden name or age, so it does not by itself settle that she is the missing Brenda Sue Goza.
-- A data-broker listing gives a Gary Goza born March 1956 in Clarksville; that is a data-broker record, not a verified marriage or identity record. Born March 1956, he would have been 19 in December 1975.
-- A data-broker listing links Gary to a "Brenda Lou Goza" born August 1957; that link is unresolved and must **NOT** be treated as the missing Brenda Sue Goza.
-- Claims that Gary later had Brenda legally declared dead so he could remarry are **unverified rumor**: no public record of a declaration of death or remarriage by Gary was found.
-- Brenda is therefore Sharon's sister-in-law — Gary's brother's wife. (Sharon is Gary's sister: 2010 Ark. App. 149.)
-- Gary is the person members of the public most often name as a suspect in online discussion; that is suspicion, not a finding, and no record names him as a suspect.
-- A forum poster also claimed a living Brenda L. Goza in Clarksville is not the same Brenda, although married to the same man the missing Brenda was married to; that is a forum claim, not a verified record.
-
-### Felix D. Goza Jr. — conditional candidate father-in-law — FIRST NAME NOW SETTLED AS FELIX
-
-- **First name settled 29 November 2026, from Arkansas Gravestones (read live): Felix D. Goza.** Oakland Memorial Cemetery, Johnson County, Arkansas — military marker (record #735459) and shared double stone (record #735462) both read "Felix D. Goza, Oct 26, 1929 – Oct 11, 1989," US Navy, Masonic emblem. The earlier "Franklin Dotson Jr." came only from the Grand Lodge of Arkansas Masonic Death Records index; **"Franklin" has no support anywhere else and is now contradicted by the stone itself — do not use Franklin.** The "D" middle initial is as the stone gives it; what D stands for is not stated on the stone. The working inference is Dotson, from his father's name — his father is obituary-verified as Felix Dotson Goza Sr. — but the stone itself does not expand it.
-- **Death date — conflict:** the stones as read say 11 October 1989; SSDI and the compiled genealogy say 15 October 1989. Do not treat 11 October as settled until the stone is re-read from a photo. Birth 26 October 1929 matches the compilation.
-- Son of Felix Dotson Goza Sr., verified via the William Paul Goza obituary (Paul was born to Felix Dotson Goza Sr. and Dixie Williams Goza, and was preceded in death by siblings including F. D. Goza Jr.). Three children: David Goza, Gary Goza, Sharon Wheeler (2010 Ark. App. 149).
-- Johnson County Treasurer, documented **only** in 1982–83 in *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983); treasurer in 1975 is **NOT** verified.
-- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. No judgeship was found. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
-- Burial: Oakland Memorial Cemetery, Johnson County.
-
-### Felix Dotson Goza Sr. — the judge, Gary's grandfather, NOT the father-in-law
-
-- Chancellor of the Fifteenth Chancery Circuit, 1955–1960; died in office in September 1960. Earlier: Hot Spring County Circuit Clerk 1925–26, County and Probate Judge, Hot Spring County Judge 1929–32. He also served in the Arkansas House of Representatives, Hot Spring County, 57th General Assembly (1949) — confirmed in the Secretary of State's *Historical Report* (2008), Ch. 4, which lists "Hot Spring–F. D. 'Dott' Goza" in the House roster.
-- **Death-date conflict:** Arkansas Gravestones, Shadowlawn Cemetery, Hot Spring County — Felix Dotson Goza, military marker (record #418571), "MACHINIST'S MATE FIRST CLASS US Navy / World War I / December 30, 1889 – September 9, 1960," shared stone with Dixie, 1898–1981 (record #418569, same dates). The stone as read says 9 September; *Hyder v. Newcomb* (a contemporaneous court record) says 7 September. The *Saline Courier* Obituary Index also says 9 September (death 9/9/1960, obituary 9/15/1960). **Do not settle 7 vs 9 September 1960 yet.** Place and cause of death are not verified.
-- Father of Felix D. Goza Jr., therefore Gary Goza's grandfather, **not** Brenda's father-in-law; he died 15 years before Brenda's disappearance, in a different county. Do not conflate the judge (Felix Sr.) with the treasurer (Felix D. Goza Jr.) — two different men, two generations.
-- Do not conflate him with the Marysville Cemetery Felix Dotson Goza in Union County: that man is Felix "Dot" Goza, 1896–1979 (Arkansas Gravestones record #1296617: born 29 Dec 1896, died 5 Feb 1979, shared stone with Eva, married 27 Apr 1919), son of Eugene Edwin Goza, not the Chancellor who died in 1960.
-- Burial: Shadowlawn Cemetery, Hot Spring County.
-
-### Martha Ann Goza — buried with Felix D. Goza; wife link now gravestone-supported, marriage record still not retrieved
-
-- **Martha Ann Davidson Goza**, born 5 September 1931 in Malvern, died 26 July 2008 at her home in Clarksville, age 76, after a long battle with cancer. Arkansas Gravestones, Oakland Memorial Cemetery, Johnson County (record #735463): shared double stone with Felix D. Goza — "Felix / Oct 26 1929 – Oct 11 1989 / Martha / Sept 5 1931 – July 26 2008 / Daughter of James Homer and Esther Wallis Davidson," Masonic emblem. Her maiden name is **Davidson**, and her parents are **James Homer Davidson and Esther Wallis Davidson** — both new, from the stone. Full obituary on file: Roller-Cox Funeral Home, Clarksville, Legacy ID 47820628.
-- Her full 2008 obituary (Roller-Cox Funeral Home, Clarksville; Legacy ID 47820628, on file) names her "husband of 41 years, F.D. Goza" — the marriage is confirmed to obituary standard. A marriage record itself has not been retrieved; the shared double stone is consistent with the obituary.
-- Do not merge her with Martha Ann Goza Everett of Houston, Mississippi (16 October 1937 – 8 January 2025, daughter of David Goza and Annie Lee Swallingsburg Goza, wife of John Mark Everett) — different people.
-- Burial: Oakland Memorial Cemetery.
-
-### Maiden name Gibson — lead only
-
-- A Websleuths poster claiming to be the husband's niece said the missing Brenda was her aunt by marriage and her maiden name was Gibson. The Websleuths thread is real and was read live 28 November 2026; the post does not name Gary. Post #18 says both things in the same post — the husband is the poster's uncle, and she married one of Brenda's cousins. Those are compatible, not contradictory.
-- Gibson-parent obituary lead: the Ann Posey Sears obituary is still the only Gibson-parent obituary naming a daughter "Brenda Goza" — son Gordon Gibson of Hartman, burial Kendall Cemetery. It is a lead for the maternal line only; it does not prove that daughter is the missing Brenda. No other Gibson-parent obituary naming a Brenda Goza turned up in the five counties searched.
-- Gibson Cemetery and Wheeler Cemetery both exist, but neither one connects to Brenda.
-
-### Property leads — undated data-broker records only
-
-- An undated FamilyTreeNow record links Gary Goza and Brenda Goza to 686 County Road 3520 (parcel 001-04959-001, 6 acres, about 1,700 sq ft, 1 bath, last sale listed $70,500 with no date given) and to 966 County Road 4418 (parcel 001-04062-004, 6.65 acres of vacant land, last sold in 2008 for $1,500). It proves **neither** ownership nor residence in any year, including 1975, and no deed, grantor, or grantee was retrieved for either parcel. No property parcels were found for Felix D. Goza Jr. or Felix Sr. in the same search (assessor roll was never searched — a negative search result only).
-
-### Marriage-record search — availability gap, not a negative finding
-
-- No Gibson–Goza license was found, and no free online index reaches 1972–75 for Johnson, Franklin, or Logan County — FamilySearch county marriages end in 1957, Ancestry marriage certificates end in 1972. Pope and Hot Spring are the only neighbouring counties with indexes reaching those years, and neither is name-searchable online; Pope has a film index, 1964–78, to browse.
-- Correct offices: marriage licenses live with the County Clerk, Michelle Frost, (479) 754-3967, 215 W. Main St., Clarksville. The Circuit Clerk, Monica King, (479) 754-2977, holds deeds and court records, not marriage licenses. (479) 754-2175 is the County Judge, Herman H. Houston, not a marriage-records number.
-- **Cleanest next step for the marriage record:** Arkansas Dept. of Health marriage coupons from 1917, searchable by bride name (try "Brenda Gibson" — maiden name unproven), county of issuance required, $10 a copy (+ $5 + $1.85 online fees), ordered at ar.gov/vitalrecords or (866) 209-9482. Release is restricted to specified persons under Ark. Code Ann. § 20-18-305. A hit there gives county, date, and groom together.
-
----
-
-## §10 — Sources and How to Help
-
-- NamUs, Missing Person / NamUs #MP73810, Brenda Sue Goza — direct read, 29 Nov 2026. https://www.namus.gov/MissingPersons/Case#/73810
-- NamUs missing-persons search, Legal Last Name "Goza" — direct read, 29 Nov 2026. https://www.namus.gov/MissingPersons/Search (5 hits: MP73810, MP136470, MP39373, MP29044, MP34737)
-- Arkansas Never Forgotten (state missing-persons site) — Brenda Sue Goza, record 189, checked live 2 Dec 2026. Lists "Moles - Cheek (face), nonspecific" under Identifying Features; screenshot in §2. Site is JavaScript-rendered and frequently blocks external fetches.
-- Arkansas Never Forgotten (state missing-persons site) — Christopher Adam Goza, record 84, checked live 2 Dec 2026. Site is JavaScript-rendered and frequently blocks external fetches.
-- Doe Network, case 4130DFAR (Brenda Sue Goza) — verified real, 28 Nov 2026.
-- The Charley Project, Brenda Sue Goza — https://charleyproject.org/case/brenda-sue-goza — last updated 24 July 2022.
-- Missing Persons Map, Brenda Sue Goza — https://missingpersonsmap.com/arkansas/case/brenda-sue-goza-namus-mp73810 — record last changed 2 Oct 2026.
-- CrimeWatchers, "BRENDA GOZA: Missing from Clarksville, AR - 7 Dec 1975 - Age 21" — https://www.crimewatchers.net/threads/brenda-goza-missing-from-clarksville-ar-7-dec-1975-age-21.1618/
-- *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149 (Gary, David Goza, Sharon Wheeler as F. D. Goza Jr.'s children).
-- *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983) (Felix D. Goza Jr. as Johnson County Treasurer, 1982–83 only).
-- Arkansas Gravestones — Felix D. Goza, military marker #735459 and shared stone #735462; Martha Ann Goza #735463; Felix Dotson Goza Sr. #418569 / #418571; Felix "Dot" Goza #1296617.
-- Websleuths thread for Brenda Goza — read live 28 Nov 2026 (forum claims only; see §9).
-- Arkansas Secretary of State, *Historical Report of the Secretary of State* (2008) — Ch. 4 (57th General Assembly), Ch. 5 (Fifteenth Chancery Circuit), Ch. 6 (Hot Spring County officials). Read 2–3 December 2026.
-- *Hyder v. Newcomb*, 352 S.W.2d 826, 234 Ark. 486 (1962) — "Judge Goza died on September 7, 1960."
-- *Saline Courier* Obituary Index 1960–1969 (Saline County Library) — "Goza, Chancellor F.D. (Dott) 9/9/1960 9/15/1960 20."
-- *McMillan v. Malvern Gravel Co.*, 136 F. Supp. 567 (W.D. Ark. 1955) — Goza's 8 July 1929 lease approval as "County & Probate Judge."
-- *McGuire v. Wallis*, 330 S.W.2d 714 (1960); *Mabry v. Covington*, 337 S.W.2d 643 (1960); *Green v. Green*, 341 S.W.2d 41 (1960); *Terry, Admx. v. Burks*; *Harris v. Harris*; *Naylor v. Goza, Judge*, 338 S.W.2d 923 (1960) — appeals from Goza's chancery court.
-- *Brown v. Mitchell*, 305 S.W.2d 854, 228 Ark. 106 (1957) — Goza succeeding Judge Rowles as Chancellor, January 1955.
-
-**If you know something:** Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 72830, **(479) 754-7724** (business line; (479) 754-2200 is the jail line). Sheriff's case A011-080 (Brenda) / A011080 (Christopher). NamUs MP73810. Brenda's state record: [record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza). Christopher's state record: [record 84](https://neverforgotten.ar.gov/details/84?page=1&name=Christopher%20Goza).
-
----
-
-## §11 — The Family Tree
+**DOCUMENTED HISTORICAL INFORMATION**
 
 Four generations of the Goza family, built only from the records named at the end of this section — court records, obituaries, gravestones, and the marriage record. Nothing here was copied from a family-tree website. The Goza tree on FamilySearch is known to be wrong in places (wrong merges between men of the same name), and no part of it was used. Where a link is not proven, this section says so in the same line.
 
@@ -427,7 +284,7 @@ Four generations of the Goza family, built only from the records named at the en
 5. Felix D. Goza Jr.'s death is 11 October 1989 on both gravestones (single stone #735459 and double stone #735462); the SSA NUMIDENT record says 15 October 1989. The stones are preferred.
 6. The Felix D. Goza Jr.–Martha Ann Davidson Goza marriage is confirmed by her 2008 obituary ("husband of 41 years") and their shared double stone, but no marriage record has been retrieved and the date is not pinned. "41 years" implies about 1967, but the children were born in the 1950s — no year is computed here.
 7. Jr.'s stone reads "Felix D. Goza" and does not expand the "D". "Dotson" for Jr. rests on genealogy records (his father is Felix Dotson Goza Sr.); the stone is not the authority for it.
-8. Gary Lynn Goza's birth, March 1956, Clarksville, rests on a data-broker listing, not a verified identity record (see §5).
+8. Gary Lynn Goza's birth, March 1956, Clarksville, rests on a data-broker listing, not a verified identity record (see §09).
 9. Brenda Sue Goza's birth year, 1957, is the figure the listings give and the state record fits; the month is disputed — one listing says August, an Ancestry tree says 8 September — and no month or day is used here. Her maiden name, Gibson, is an unverified lead only; see the lead box above.
 
 ### Records behind this tree
@@ -441,4 +298,294 @@ Four generations of the Goza family, built only from the records named at the en
 - **Lead only** — Hannah Gibson obituary — names her paternal grandparents "Gordon Russell and Cynthia Gibson". Lead only; the "Cynthia" conflict is in the box above.
 - Arkansas Never Forgotten — Christopher Adam Goza, record 84 (state record; "Adam" from the record's display of his name).
 
-*Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026. Built from verified records only. Family material is in §9, labelled unverified. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*
+*Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026. Built from verified records only. Family material is in §06, labelled unverified research. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*
+
+### Unverified research — separate from the case record
+
+**UNVERIFIED RESEARCH**
+
+*Everything in this section is secondary information only. It does not appear in NamUs, Charley Project, Doe Network, or the state missing-person records. Nothing here is case-record fact. Do not move any of it into the verified case-record sections without a primary record.*
+
+### Gary Goza — husband, family-confirmed; paper record still outstanding
+
+- Gary Goza is the son of Felix D. Goza Jr.: *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149, states "F.D. Goza, Jr., had three children, appellants David Goza, Gary Goza, and Sharon Wheeler."
+- Gary Goza is Brenda Sue Goza's husband by family confirmation (30 November 2026): Gary and Brenda *were* married. No marriage record has yet been retrieved to confirm it on paper — the marriage index (1973–75) and the declaration-of-death file remain the targets. Martha Ann Goza's 2008 obituary names "Gary Goza (wife Brenda, Clarksville)" — the first published record naming a wife Brenda for Gary — but gives no maiden name or age, so it does not by itself settle that she is the missing Brenda Sue Goza.
+- A data-broker listing gives a Gary Goza born March 1956 in Clarksville; that is a data-broker record, not a verified marriage or identity record. Born March 1956, he would have been 19 in December 1975.
+- A data-broker listing links Gary to a "Brenda Lou Goza" born August 1957; that link is unresolved and must **NOT** be treated as the missing Brenda Sue Goza.
+- Claims that Gary later had Brenda legally declared dead so he could remarry are **unverified rumor**: no public record of a declaration of death or remarriage by Gary was found.
+- Brenda is therefore Sharon's sister-in-law — Gary's brother's wife. (Sharon is Gary's sister: 2010 Ark. App. 149.)
+- Gary is the person members of the public most often name as a suspect in online discussion; that is suspicion, not a finding, and no record names him as a suspect.
+- A forum poster also claimed a living Brenda L. Goza in Clarksville is not the same Brenda, although married to the same man the missing Brenda was married to; that is a forum claim, not a verified record.
+
+### Felix D. Goza Jr. — conditional candidate father-in-law — FIRST NAME NOW SETTLED AS FELIX
+
+- **First name settled 29 November 2026, from Arkansas Gravestones (read live): Felix D. Goza.** Oakland Memorial Cemetery, Johnson County, Arkansas — military marker (record #735459) and shared double stone (record #735462) both read "Felix D. Goza, Oct 26, 1929 – Oct 11, 1989," US Navy, Masonic emblem. The earlier "Franklin Dotson Jr." came only from the Grand Lodge of Arkansas Masonic Death Records index; **"Franklin" has no support anywhere else and is now contradicted by the stone itself — do not use Franklin.** The "D" middle initial is as the stone gives it; what D stands for is not stated on the stone. The working inference is Dotson, from his father's name — his father is obituary-verified as Felix Dotson Goza Sr. — but the stone itself does not expand it.
+- **Death date — conflict:** the stones as read say 11 October 1989; SSDI and the compiled genealogy say 15 October 1989. Do not treat 11 October as settled until the stone is re-read from a photo. Birth 26 October 1929 matches the compilation.
+- Son of Felix Dotson Goza Sr., verified via the William Paul Goza obituary (Paul was born to Felix Dotson Goza Sr. and Dixie Williams Goza, and was preceded in death by siblings including F. D. Goza Jr.). Three children: David Goza, Gary Goza, Sharon Wheeler (2010 Ark. App. 149).
+- Johnson County Treasurer, documented **only** in 1982–83 in *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983); treasurer in 1975 is **NOT** verified.
+- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. No judgeship was found. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
+- Burial: Oakland Memorial Cemetery, Johnson County.
+
+### Felix Dotson Goza Sr. — the judge, Gary's grandfather, NOT the father-in-law
+
+- Chancellor of the Fifteenth Chancery Circuit, 1955–1960; died in office in September 1960. Earlier: Hot Spring County Circuit Clerk 1925–26, County and Probate Judge, Hot Spring County Judge 1929–32. He also served in the Arkansas House of Representatives, Hot Spring County, 57th General Assembly (1949) — confirmed in the Secretary of State's *Historical Report* (2008), Ch. 4, which lists "Hot Spring–F. D. 'Dott' Goza" in the House roster.
+- **Death-date conflict:** Arkansas Gravestones, Shadowlawn Cemetery, Hot Spring County — Felix Dotson Goza, military marker (record #418571), "MACHINIST'S MATE FIRST CLASS US Navy / World War I / December 30, 1889 – September 9, 1960," shared stone with Dixie, 1898–1981 (record #418569, same dates). The stone as read says 9 September; *Hyder v. Newcomb* (a contemporaneous court record) says 7 September. The *Saline Courier* Obituary Index also says 9 September (death 9/9/1960, obituary 9/15/1960). **Do not settle 7 vs 9 September 1960 yet.** Place and cause of death are not verified.
+- Father of Felix D. Goza Jr., therefore Gary Goza's grandfather, **not** Brenda's father-in-law; he died 15 years before Brenda's disappearance, in a different county. Do not conflate the judge (Felix Sr.) with the treasurer (Felix D. Goza Jr.) — two different men, two generations.
+- Do not conflate him with the Marysville Cemetery Felix Dotson Goza in Union County: that man is Felix "Dot" Goza, 1896–1979 (Arkansas Gravestones record #1296617: born 29 Dec 1896, died 5 Feb 1979, shared stone with Eva, married 27 Apr 1919), son of Eugene Edwin Goza, not the Chancellor who died in 1960.
+- Burial: Shadowlawn Cemetery, Hot Spring County.
+
+### Martha Ann Goza — buried with Felix D. Goza; wife link now gravestone-supported, marriage record still not retrieved
+
+- **Martha Ann Davidson Goza**, born 5 September 1931 in Malvern, died 26 July 2008 at her home in Clarksville, age 76, after a long battle with cancer. Arkansas Gravestones, Oakland Memorial Cemetery, Johnson County (record #735463): shared double stone with Felix D. Goza — "Felix / Oct 26 1929 – Oct 11 1989 / Martha / Sept 5 1931 – July 26 2008 / Daughter of James Homer and Esther Wallis Davidson," Masonic emblem. Her maiden name is **Davidson**, and her parents are **James Homer Davidson and Esther Wallis Davidson** — both new, from the stone. Full obituary on file: Roller-Cox Funeral Home, Clarksville, Legacy ID 47820628.
+- Her full 2008 obituary (Roller-Cox Funeral Home, Clarksville; Legacy ID 47820628, on file) names her "husband of 41 years, F.D. Goza" — the marriage is confirmed to obituary standard. A marriage record itself has not been retrieved; the shared double stone is consistent with the obituary.
+- Do not merge her with Martha Ann Goza Everett of Houston, Mississippi (16 October 1937 – 8 January 2025, daughter of David Goza and Annie Lee Swallingsburg Goza, wife of John Mark Everett) — different people.
+- Burial: Oakland Memorial Cemetery.
+
+### Maiden name Gibson — lead only
+
+- A Websleuths poster claiming to be the husband's niece said the missing Brenda was her aunt by marriage and her maiden name was Gibson. The Websleuths thread is real and was read live 28 November 2026; the post does not name Gary. Post #18 says both things in the same post — the husband is the poster's uncle, and she married one of Brenda's cousins. Those are compatible, not contradictory.
+- Gibson-parent obituary lead: the Ann Posey Sears obituary is still the only Gibson-parent obituary naming a daughter "Brenda Goza" — son Gordon Gibson of Hartman, burial Kendall Cemetery. It is a lead for the maternal line only; it does not prove that daughter is the missing Brenda. No other Gibson-parent obituary naming a Brenda Goza turned up in the five counties searched.
+- Gibson Cemetery and Wheeler Cemetery both exist, but neither one connects to Brenda.
+
+---
+
+## §07 — Historical Research and Public Records
+
+Felix Dotson Goza Sr. and his son Felix D. Goza Jr. — shown here because the family they belonged to is part of this case's story.
+
+**DOCUMENTED HISTORICAL INFORMATION**
+
+Felix Dotson Goza Sr. — Chancellor of the Fifteenth Chancery Circuit — and his son Felix D. Goza Jr. are shown here because the family they belonged to is part of this case's story. What follows is verified from court records, the Arkansas Secretary of State's *Historical Report* (2008), and gravestone reads — research completed 2–3 December 2026. Where the record conflicts or runs out, this section says so.
+
+### Felix Dotson Goza Sr. — the judge
+
+Born 30 December 1889, Donaldson, Hot Spring County — as read from his gravestone (Arkansas Gravestones #418571); his birth is not verified from a primary record. He was Gary Goza's grandfather — **not** Brenda's father-in-law. He died in September 1960, fifteen years before Brenda and Christopher went missing. Do not conflate the judge (Felix Sr.) with the treasurer (Felix D. Goza Jr.) — two different men, two generations.
+
+| Office | Dates |
+|---|---|
+| **Circuit Clerk, Hot Spring County** | 1925–1926 |
+| **County Judge (County & Probate Judge), Hot Spring County** | 1929–1932 |
+| **Attorney, Malvern** | Documented as counsel 1936–1943 |
+| **Arkansas House of Representatives, Hot Spring County, 57th General Assembly** | 10 January–10 March 1949 |
+| **Chancellor, Fifteenth Chancery Circuit (Saline, Grant, and Hot Spring counties)** | 1955–1960 |
+
+**Correction, 2 December 2026:** this file previously listed the wrong years for both offices. Both were wrong — they came from misreading the Secretary of State's *Historical Report* county-officials table, which lists the term *before* the name. Correctly read, those years belonged to F. B. Goza (Circuit Clerk, 1927 and 1928) and S. E. Henry (County Judge, 1933 and 1934). The correction also settles an old puzzle: Goza signed a lease approval on 8 July 1929 as "County & Probate Judge" (*McMillan v. Malvern Gravel Co.*, 136 F. Supp. 567) because he *was* County Judge in 1929.
+
+**Death — date unresolved, place and cause unverified.** He died in September 1960, in office as Chancellor — he was on the bench as late as 25 August 1960, and Ted Donham was appointed to succeed him on 15 September 1960. The exact day is not settled: *Hyder v. Newcomb*, 352 S.W.2d 826 (Ark. 1962), says he died 7 September 1960; his gravestone as read (Arkansas Gravestones #418571, Shadowlawn Cemetery, Malvern) and the *Saline Courier* Obituary Index say 9 September 1960 (obituary 15 September 1960). Do not settle 7 vs 9 September. No obituary text or death certificate has been found, so the place and cause of death are not verified — do not state either.
+
+### His record as Chancellor — what the appeals show
+
+No legislation, committee assignment, or vote of his from the 1949 House session was found. As Chancellor, his decisions were routinely appealed, with mixed outcomes. Nothing of his was identified as a landmark decision, and nothing is named for him.
+
+- *McGuire v. Wallis*, 330 S.W.2d 714 (11 Jan 1960, Hot Spring Chancery) — **reversed** (adverse possession between cotenants; his finding held contrary to the weight of the evidence).
+- *Mabry v. Covington*, 337 S.W.2d 643 (30 May 1960, Saline Chancery) — affirmed (constructive trust).
+- *Green v. Green*, 341 S.W.2d 41 (12 Dec 1960, Saline Chancery) — affirmed in part / reversed in part (child support).
+- *Terry, Admx. v. Burks* (Hot Spring Chancery) — affirmed (partnership accounting).
+- *Harris v. Harris* (Saline Chancery) — affirmed.
+- *Naylor v. Goza, Judge*, 338 S.W.2d 923 (10 Oct 1960) — mandamus to compel him to reduce oral rulings to writing; writ denied after his death.
+- *Hyder v. Newcomb* — his most consequential posthumous case, about the decree he pronounced on 25 August 1960 but never signed.
+
+These outcomes are the appellate court's, not a personal accomplishment. The only documented fraternal fact is his name in the Grand Lodge of Arkansas Masonic death-records index — no lodge, office, or date. Burial: Shadowlawn Cemetery, Hot Spring County.
+
+### Felix D. Goza Jr. — the treasurer, not a judge
+
+Felix D. Goza Jr. was the son of Felix Dotson Goza Sr. and the father of Gary Goza, David Goza, and Sharon Wheeler (*Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149). He was **not** a judge — he held no judgeship. His first name is settled as Felix from his gravestone (Oakland Memorial Cemetery, Johnson County — military marker #735459 and shared double stone #735462, both reading "Felix D. Goza, Oct 26, 1929 – Oct 11, 1989," US Navy, Masonic emblem). The earlier "Franklin" came only from the Grand Lodge Masonic Death Records index and has no support anywhere else — do not use Franklin. What the "D" stands for is not stated on the stone.
+
+- **Born:** 26 October 1929, Malvern. **Died:** October 1989 — the stones as read say 11 October; SSDI and the compiled genealogy say 15 October. Do not settle 11 vs 15 October until the stone is re-read from a photo.
+- **Johnson County Treasurer, documented 1982–83 only** (*Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95, 1983). Whether he held the office in 1975 is **not** verified.
+- He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
+- "Never left Johnson County" is a family account — and loose: he was born in Malvern, so he came to Johnson County and stayed.
+- **Burial:** Oakland Memorial Cemetery, Johnson County.
+
+### Do not confuse them with these men
+
+- Felix Dotson "Dot" Goza of Union County (29 December 1896 – 5 February 1979, wife Eva) is a **different man** — not the Chancellor who died in 1960.
+- Franklin D. R. Goza (26 July 1932 – 7 February 1994, Marine 1LT, Korea) is a **different man**.
+- F. B. Goza — Hot Spring County Circuit Clerk in 1927 and 1928 — is a **different Goza**; his term was misattributed to Felix Sr. by the table misreading corrected above.
+- S. E. Henry — Circuit Clerk 1921–1925 and County Judge in 1933 and 1934 — is **not** a Goza; both of his terms were misattributed to Felix Sr. by the same misreading.
+
+---
+
+---
+
+## §08 — Locations, Properties, and Geographic Research
+
+What the record says about places — and what it does not.
+
+**REPORTED INFORMATION**
+
+### Property leads — undated data-broker records only
+
+- An undated FamilyTreeNow record links Gary Goza and Brenda Goza to 686 County Road 3520 (parcel 001-04959-001, 6 acres, about 1,700 sq ft, 1 bath, last sale listed $70,500 with no date given) and to 966 County Road 4418 (parcel 001-04062-004, 6.65 acres of vacant land, last sold in 2008 for $1,500). It proves **neither** ownership nor residence in any year, including 1975, and no deed, grantor, or grantee was retrieved for either parcel. No property parcels were found for Felix D. Goza Jr. or Felix Sr. in the same search (assessor roll was never searched — a negative search result only).
+
+**Residence.** No street address for Brenda and Christopher in 1975 is publicly listed in any source found. That is an open question — see §11, question 2. The parcels above prove neither ownership nor residence in any year, including 1975.
+
+**Burial places named in the record.** Felix Dotson Goza Sr. is buried at Shadowlawn Cemetery, Hot Spring County; Felix D. Goza Jr. and Martha Ann Davidson Goza at Oakland Memorial Cemetery, Johnson County; Felicia Ann Goza at Ouachita Cemetery, Donaldson. These places are stated in §06 and §07 and are not repeated here as separate findings.
+
+---
+
+## §09 — Investigative Leads and Reported Information
+
+One name only, and the searches that are still open. Suspicion is not a finding.
+
+**REPORTED INFORMATION**
+
+One name only. No record names any other person of interest, suspect, or theory in this case — see "Why not" below.
+
+### Gary Goza
+
+#### Why
+
+- He was Brenda's husband — by family confirmation (30 November 2026). No marriage record has yet been retrieved to confirm it on paper.
+- He was 19 in December 1975 (born March 1956, per a data-broker listing — a data-broker record, not a verified identity record).
+- He was the closest person to her. A husband is the person any investigation asks about first.
+- Public suspicion: Gary is the person members of the public most often name as a suspect in online discussion, and "Gary is who people think did it" (2 December 2026). That is suspicion, not a finding.
+
+#### Why not
+
+- No record — NamUs, the state record, the Charley Project, or the Doe Network — names any suspect, person of interest, or theory at all.
+- No source states foul play was or was not suspected.
+- No witness, no statement, and no physical evidence pointing at Gary — or at anyone — has been found in any source read so far.
+- Detectives have questioned the family over the years (family account, 30 November 2026). Being questioned as family is not the same as being named a suspect — no record names Gary as a suspect.
+- Claims that Gary later had Brenda legally declared dead so he could remarry are unverified rumor: no public record of a declaration of death or remarriage by Gary was found.
+- No source supports a cover-up claim, and no public evidence of misconduct or foul play was found.
+
+**Bottom line:** the case against Gary in the public record is two lines — husband, and public suspicion. Everything else in the record points the other way: nothing names him, nothing accuses him, and nothing establishes that a crime was committed at all. Do not treat suspicion as a finding.
+
+---
+
+### Marriage-record search — availability gap, not a negative finding
+
+- No Gibson–Goza license was found, and no free online index reaches 1972–75 for Johnson, Franklin, or Logan County — FamilySearch county marriages end in 1957, Ancestry marriage certificates end in 1972. Pope and Hot Spring are the only neighbouring counties with indexes reaching those years, and neither is name-searchable online; Pope has a film index, 1964–78, to browse.
+- Correct offices: marriage licenses live with the County Clerk, Michelle Frost, (479) 754-3967, 215 W. Main St., Clarksville. The Circuit Clerk, Monica King, (479) 754-2977, holds deeds and court records, not marriage licenses. (479) 754-2175 is the County Judge, Herman H. Houston, not a marriage-records number.
+- **Cleanest next step for the marriage record:** Arkansas Dept. of Health marriage coupons from 1917, searchable by bride name (try "Brenda Gibson" — maiden name unproven), county of issuance required, $10 a copy (+ $5 + $1.85 online fees), ordered at ar.gov/vitalrecords or (866) 209-9482. Release is restricted to specified persons under Ark. Code Ann. § 20-18-305. A hit there gives county, date, and groom together.
+
+---
+
+**Newspaper search.** A search of the *Johnson County Graphic*, December 1975 through spring 1976, was requested from the Arkansas State Archives on 29 November 2026; no reply had arrived as of 2 December 2026. See also §04 and §11, question 14.
+
+**Maiden-name lead.** The suggestion that Brenda's maiden name was Gibson is an unverified lead only, set out in full in §06, Unverified Research.
+
+---
+
+## §10 — Conflicting Information and Record Discrepancies
+
+Originally titled "Why It Don't Add Up" in the earlier edition — six mismatches, each stated with its evidence. Nothing here is speculation — each one is a fact about the record that does not sit right, and none of them is settled.
+
+**UNRESOLVED QUESTION**
+
+### Discrepancies register
+
+| Issue | What the sources say | Treated in |
+| --- | --- | --- |
+| **Brenda's age** | NamUs and the Arkansas state record: 18 in December 1975. Charley Project and Doe Network: 21. An older copy of the NamUs record itself also carried 21. | §05, §10 |
+| **Cheek mole** | Arkansas Never Forgotten record 189 lists "Moles — Cheek (face), nonspecific." NamUs Distinctive Physical Features: "No Information Entered." The family does not recognise a mole on Brenda. | §02, §05 |
+| **Agency case number** | Direct read of NamUs, 30 November 2026: A011-080, case owner shown as Lt. Jennifer McLemore. The readable copy of the record shows the agency-number field blank and the case owner as SVU Detective Jennifer McLemore. Christopher's record drops the hyphen: A011080. Doe Network records it as "N/A." Unverified with JCSO directly. | §01, §05 |
+| **Christopher's NamUs number** | None found. He has a state record only — Arkansas Never Forgotten record 84. No number is invented here. | §01, §03, §05 |
+| **Duplicate numbers** | MP10072, MP10215, 22-00629 (also 2017-8474 in one listing) look like duplicate or legacy / aggregator numbers for the same case, not second cases. That has not been confirmed with NamUs or the state. | §05 |
+| **Felix Sr. death date** | *Hyder v. Newcomb* says 7 September 1960. His gravestone and the *Saline Courier* Obituary Index say 9 September 1960. Not settled. | §06, §07 |
+| **Felix Jr. death date** | Both gravestones say 11 October 1989. SSDI and the compiled genealogy say 15 October 1989. Not settled until the stone is re-read from a photo. | §06, §07 |
+| **William Thomas Goza — Ada Williams marriage** | One copy of the record says 13 May 1886, another says 12 May. Ada's dates carry a second variant: FamilySearch header 28 Oct 1868 – 14 Jan 1937; Find a Grave Index figures 28 Dec 1868 – 13 Jan 1937 are preferred. | §06 |
+| **Brenda's birth date** | No date of birth is published in any verified record read so far. The listings give a birth year of 1957; the month is disputed — one listing says August, an Ancestry tree says 8 September — and no month or day is used here. | §05, §06 |
+| **Sheriff's contact and case owner** | Older listings give (479) 754-7810 and "SVU Det. Jennifer McLemore." The sheriff's business number is (479) 754-7724. Current assignment is unconfirmed. | §01, §05 |
+
+Six mismatches, each stated with its evidence. Nothing here is speculation — each one is a fact about the record that does not sit right, and none of them is settled.
+
+1. **The judge was dead fifteen years before they went missing.** Felix Dotson Goza Sr. died in September 1960. Brenda and Christopher went missing on 7 December 1975 — fifteen years and three months later. Whatever prominence he held — Chancellor, state representative, county judge — it cannot explain anything about a disappearance that happened a decade and a half after his death. He was Gary's grandfather, not Brenda's father-in-law, and he died in a different county.
+2. **Her age is 18 in two records and 21 in two others.** NamUs and the state record say 18 in December 1975. The Charley Project and Doe Network say 21. An older copy of the NamUs record itself also carried 21. The current NamUs figure is 18 — but the wrong number is the one that spread through aggregators, Facebook, and the Websleuths thread title.
+3. **The state record lists a mole that NamUs does not — and the family does not recognise.** Brenda's Arkansas Never Forgotten record (189) lists "Moles - Cheek (face), nonspecific" under Identifying Features. NamUs Distinctive Physical Features says "No Information Entered." The family does not recognise a mole on Brenda. Three accounts of the same woman, and they do not agree on her face.
+4. **The case sat with almost no public record for 45 years.** Brenda and Christopher disappeared in December 1975. The NamUs case was not created until 22 September 2020. Nothing in the public record covers the 45 years in between — no report, no search, no update, no statement.
+5. **The son's own open record was unknown to retellings until November 2026.** For years, every retelling said only "it is unclear whether the son was ever located." Christopher has his own separate open record — Arkansas Never Forgotten record 84, same date, same agency, same case number — and it was not found until the research behind this file in November 2026.
+6. **The marriage is confirmed by family but not on paper.** Gary and Brenda were married — family confirmation, 30 November 2026. No marriage record has yet been retrieved, no declaration-of-death file has been found, and the remarriage timing is unknown. The central relationship in this case rests on a family's word, not a document.
+
+---
+
+---
+
+## §11 — Unanswered Questions
+
+Everything below is a question the public record does not answer — not a gap in this page. Each one needs a record, a witness, or a document to close it.
+
+**UNRESOLVED QUESTION**
+
+Everything below is a question the public record does not answer — not a gap in this page. Each one needs a record, a witness, or a document to close it.
+
+1. **Who reported them missing, and when?** No reporter and no report date appear in any source found. The sheriff's file has not been seen — confirming A011-080 directly with the Johnson County Sheriff's Office is the way to ask whether the file names a reporter, a report date, or a residence address.
+2. **Where did they live?** No street address is publicly listed in any source found. (No 1975 residence address; the §08 parcels are undated data-broker links.)
+3. **What was left behind at the residence?** No inventory in any source.
+4. **Was a vehicle involved?** NamUs Transportation: No Information Entered; no vehicle is named anywhere.
+5. **What time of day did they disappear? Who last saw her? What was she wearing?** NamUs: Clothing and Accessories: No Information Entered. No last person to see her is named anywhere.
+6. **Was foul play involved — or not?** No source states foul play was or was not suspected. There is no finding either way.
+7. **Was there a search? Where, and what did it find?** No search, search area, or search result appears in any source found.
+8. **When was Brenda born?** Age is settled at 18 (NamUs and the state record), but no date of birth is published in any verified record read so far. A birth certificate would settle it. Do not use a family-tree date as settled.
+9. **Was Gary Goza Brenda's husband on paper?** The marriage is family-confirmed (30 November 2026), but no marriage record has yet been retrieved. The marriage index (1973–75) and the declaration-of-death file remain the targets. Remarriage timing is unknown: no public record of a declaration of death or remarriage by Gary was found.
+10. **Why does the state record list a mole that NamUs does not?** Brenda's Arkansas Never Forgotten record (189) lists "Moles - Cheek (face), nonspecific" under Identifying Features; NamUs Distinctive Physical Features says "No Information Entered"; the family does not recognise a mole on Brenda. The sources disagree and the disagreement is not settled.
+11. **Why do the Charley Project and Doe Network say 21 when NamUs and the state record say 18?** The "21" appears in both listings and propagated through aggregators, Facebook, and the Websleuths thread title. An older copy of the NamUs record itself also carried 21. The current NamUs figure is 18.
+12. **Does Christopher have a NamUs entry under a different spelling?** He has a state record (84) but no NamUs MP number found. Check whether NamUs ever carried a separate Christopher entry, and whether the sheriff's file treats the two as one case or two.
+13. **Are MP10072, MP10215, and 22-00629 legacy duplicates of MP73810?** They look like duplicate or legacy / aggregator numbers for the same case, not second cases — but that has not been confirmed with NamUs or the state.
+14. **What did the Johnson County Graphic report in December 1975 through spring 1976?** A newspaper search was requested from the Arkansas State Archives on 29 November 2026; no reply had arrived as of 2 December 2026. The newspaper record is the best remaining chance of primary detail on the disappearance itself.
+
+**Local comparison only — no link implied:** Paulette T. Cosolo (Johnson County, 24 August 1989) was discovered missing when her young son woke and could not find her; her purse and money were left behind. Her body was found 26 August 1989 near Lake Ludwig; she had been shot multiple times (Arkansas State Police cold case 74-503-89). The comparison shows how much more detail a documented case can carry. It does not imply any link to the Goza case.
+
+---
+
+---
+
+## §12 — Source Documentation and References
+
+Every source, and the sheriff's number.
+
+**OFFICIAL RECORD**
+
+- NamUs, Missing Person / NamUs #MP73810, Brenda Sue Goza — direct read, 29 Nov 2026. https://www.namus.gov/MissingPersons/Case#/73810
+- NamUs missing-persons search, Legal Last Name "Goza" — direct read, 29 Nov 2026. https://www.namus.gov/MissingPersons/Search (5 hits: MP73810, MP136470, MP39373, MP29044, MP34737)
+- Arkansas Never Forgotten (state missing-persons site) — Brenda Sue Goza, record 189, checked live 2 Dec 2026. Lists "Moles - Cheek (face), nonspecific" under Identifying Features; screenshot in §02. Site is JavaScript-rendered and frequently blocks external fetches.
+- Arkansas Never Forgotten (state missing-persons site) — Christopher Adam Goza, record 84, checked live 2 Dec 2026. Site is JavaScript-rendered and frequently blocks external fetches.
+- Doe Network, case 4130DFAR (Brenda Sue Goza) — verified real, 28 Nov 2026.
+- The Charley Project, Brenda Sue Goza — https://charleyproject.org/case/brenda-sue-goza — last updated 24 July 2022.
+- Missing Persons Map, Brenda Sue Goza — https://missingpersonsmap.com/arkansas/case/brenda-sue-goza-namus-mp73810 — record last changed 2 Oct 2026.
+- CrimeWatchers, "BRENDA GOZA: Missing from Clarksville, AR - 7 Dec 1975 - Age 21" — https://www.crimewatchers.net/threads/brenda-goza-missing-from-clarksville-ar-7-dec-1975-age-21.1618/
+- *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149 (Gary, David Goza, Sharon Wheeler as F. D. Goza Jr.'s children).
+- *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983) (Felix D. Goza Jr. as Johnson County Treasurer, 1982–83 only).
+- Arkansas Gravestones — Felix D. Goza, military marker #735459 and shared stone #735462; Martha Ann Goza #735463; Felix Dotson Goza Sr. #418569 / #418571; Felix "Dot" Goza #1296617.
+- Websleuths thread for Brenda Goza — read live 28 Nov 2026 (forum claims only; see §06).
+- Arkansas Secretary of State, *Historical Report of the Secretary of State* (2008) — Ch. 4 (57th General Assembly), Ch. 5 (Fifteenth Chancery Circuit), Ch. 6 (Hot Spring County officials). Read 2–3 December 2026.
+- *Hyder v. Newcomb*, 352 S.W.2d 826, 234 Ark. 486 (1962) — "Judge Goza died on September 7, 1960."
+- *Saline Courier* Obituary Index 1960–1969 (Saline County Library) — "Goza, Chancellor F.D. (Dott) 9/9/1960 9/15/1960 20."
+- *McMillan v. Malvern Gravel Co.*, 136 F. Supp. 567 (W.D. Ark. 1955) — Goza's 8 July 1929 lease approval as "County & Probate Judge."
+- *McGuire v. Wallis*, 330 S.W.2d 714 (1960); *Mabry v. Covington*, 337 S.W.2d 643 (1960); *Green v. Green*, 341 S.W.2d 41 (1960); *Terry, Admx. v. Burks*; *Harris v. Harris*; *Naylor v. Goza, Judge*, 338 S.W.2d 923 (1960) — appeals from Goza's chancery court.
+- *Brown v. Mitchell*, 305 S.W.2d 854, 228 Ark. 106 (1957) — Goza succeeding Judge Rowles as Chancellor, January 1955.
+
+**If you know something:** Johnson County Sheriff's Office, 301 Porter Industrial Road, Clarksville, AR 72830, **(479) 754-7724** (business line; (479) 754-2200 is the jail line). Sheriff's case A011-080 (Brenda) / A011080 (Christopher). NamUs MP73810. Brenda's state record: [record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza). Christopher's state record: [record 84](https://neverforgotten.ar.gov/details/84?page=1&name=Christopher%20Goza).
+
+---
+
+### Source directory
+
+| Source | Purpose |
+| --- | --- |
+| [NamUs MP73810](https://www.namus.gov/MissingPersons/Case#/73810) | Brenda's national record — direct read 29 November 2026 |
+| [NamUs missing-persons search](https://www.namus.gov/MissingPersons/Search) | National database searches — "Goza", 29 November 2026, 5 hits |
+| [Arkansas Never Forgotten, record 189](https://neverforgotten.ar.gov/details/189?page=1&name=Brenda%20Goza) | Brenda's state record — checked live 2 December 2026 |
+| [Arkansas Never Forgotten, record 84](https://neverforgotten.ar.gov/details/84?page=1&name=Christopher%20Goza) | Christopher's state record — checked live 2 December 2026 |
+| [Charley Project](https://charleyproject.org/case/brenda-sue-goza) | Independent case profile — last updated 24 July 2022 |
+| [Missing Persons Map](https://missingpersonsmap.com/arkansas/case/brenda-sue-goza-namus-mp73810) | Secondary case listing — record last changed 2 October 2026 |
+| [CrimeWatchers](https://www.crimewatchers.net/threads/brenda-goza-missing-from-clarksville-ar-7-dec-1975-age-21.1618/) | Historical discussion and archived record |
+| [Existing homepage](https://daniel-lingar.github.io/brenda-sue-goza/) | Current website — this redesign is a draft of it, not yet published |
+| [Existing case file](https://daniel-lingar.github.io/brenda-sue-goza/case-file.html) | Current research archive — the source of the content preserved here |
+
+NamUs and the Arkansas state pages are JavaScript-rendered and were not fully readable through every retrieval method. Their direct records remain the controlling references. The Doe Network case is 4130DFAR (Brenda Sue Goza), verified real 28 November 2026; no direct URL for it is given in the existing case file, and none is invented here.
+
+This case is open. Christopher's record was live in the Arkansas state database as of November 2026; Brenda's state record is record 189 (checked live 2 December 2026). The Johnson County Sheriff's Office is the investigating agency.
+
+### Johnson County Sheriff's Office
+
+The investigating agency for this case. In an emergency, call 911.
+
+**(479) 754-7724**
+
+301 Porter Industrial Road, Clarksville, AR 72830
+
+Reference **A011-080** (Brenda) / **A011080** (Christopher) when you call. Older listings show (479) 754-7810 for this office; (479) 754-2200 is the jail line — the sheriff's business number is (479) 754-7724 (a second business line, (479) 754-7612, is also listed by the county). Sheriff transition, 2026: Grant Nicely is interim sheriff through 31 December 2026; Gaston Griggs was elected 3 November 2026, to be sworn in 1 January 2027.
+
+*Public edition, 29 November 2026; corrections 30 November 2026; corrections 2 December 2026; restructured 2 December 2026; family tree added 3 December 2026; disclaimer revised 4 December 2026; redesigned in draft, December 2026 — not yet published. Built from verified records only. Family material is in §06, labelled unverified research. No DOB and no Christopher NamUs number are stated anywhere in this file, because no verified record read so far establishes them.*
