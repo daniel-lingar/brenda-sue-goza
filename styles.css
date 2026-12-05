@@ -334,10 +334,31 @@ section:last-of-type {
 }
 
 /* Photo rows: cap figures so a long caption cannot stretch the row */
+.photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.2rem;
+  justify-content: center;
+  margin: 2rem 0;
+}
 .photo-row figure {
   flex: 0 1 340px;
   min-width: 0;
   max-width: 340px;
+  margin: 0;
+}
+.photo-row img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #E4E4E7;
+  border-radius: 4px;
+}
+.photo-row figcaption {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+  font-style: italic;
 }
 
 /* Facts lists: grid rows do not shrink around a float */
