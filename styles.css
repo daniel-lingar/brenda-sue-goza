@@ -93,6 +93,14 @@ nav { display: flex; justify-content: space-between; align-items: center; paddin
 .hero .subtitle { font-size: 1.2rem; color: var(--color-gold); font-family: var(--font-heading); letter-spacing: 1px; margin-bottom: 1rem; }
 .hero .location { font-size: 1rem; color: var(--color-text-light); }
 
+.hero-photos { display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center; margin: 0 0 1.5rem; }
+.hero-photos figure { margin: 0; background: var(--surface-2); border: 1px solid var(--line-strong); padding: 8px 8px 6px; }
+.hero-photos img { display: block; height: 300px; width: auto; }
+.hero-photos figcaption { font-size: 0.8rem; color: var(--color-text-light); padding-top: 6px; text-align: left; }
+@media (max-width: 699px) {
+  .hero-photos img { height: 190px; }
+}
+
 /* Sections & Cards */
 section { padding: 3rem 0; border-bottom: 1px solid var(--color-gray); }
 section:last-of-type { border-bottom: none; }
