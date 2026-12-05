@@ -1,6 +1,4 @@
-Compiled by Daniel Lingar · Independent public-record research  
-Not an official law enforcement or legal record · Mistakes may exist  
-Corrections and additional information may be sent to lingardaniel1@gmail.com
+Compiled by Daniel Lingar from independent public-record research. This is not an official law enforcement or legal record, and errors may be present. Corrections and additional information may be sent to lingardaniel1@gmail.com.
 
 # Brenda Sue Goza — Case File
 ## Missing persons, Johnson County, Arkansas — Case A011-080
