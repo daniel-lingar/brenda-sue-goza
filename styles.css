@@ -97,13 +97,14 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .filebar b { color: var(--ink); font-weight: 600; }
 
-/* --- Disclaimer bar (top of every page, small and muted) ---------------- */
+/* --- Disclaimer bar (top of every page, large and plain) ------------------ */
 .disclaimer {
-  padding: .55rem 0 .5rem;
+  padding: .8rem 0 .75rem;
   border-bottom: 1px solid var(--line);
-  font-family: var(--mono); font-size: .82rem; letter-spacing: .04em;
-  color: var(--ink-faint); text-align: center;
+  font-family: var(--mono); font-size: 1.05rem; line-height: 1.5; letter-spacing: .04em;
+  color: var(--ink-soft); text-align: center;
 }
+.disclaimer a { color: var(--ink); }
 
 /* --- Site navigation (kept small and mono so it never competes) ---------- */
 .site-nav {
