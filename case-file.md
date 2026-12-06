@@ -322,7 +322,7 @@ Four generations of the Goza family, built only from the records named at the en
 - **First name settled 29 November 2026, from Arkansas Gravestones (read live): Felix D. Goza.** Oakland Memorial Cemetery, Johnson County, Arkansas — military marker (record #735459) and shared double stone (record #735462) both read "Felix D. Goza, Oct 26, 1929 – Oct 11, 1989," US Navy, Masonic emblem. The earlier "Franklin Dotson Jr." came only from the Grand Lodge of Arkansas Masonic Death Records index; **"Franklin" has no support anywhere else and is now contradicted by the stone itself — do not use Franklin.** The "D" middle initial is as the stone gives it; what D stands for is not stated on the stone. The working inference is Dotson, from his father's name — his father is obituary-verified as Felix Dotson Goza Sr. — but the stone itself does not expand it.
 - **Death date — conflict:** the stones as read say 11 October 1989; SSDI and the compiled genealogy say 15 October 1989. Do not treat 11 October as settled until the stone is re-read from a photo. Birth 26 October 1929 matches the compilation.
 - Son of Felix Dotson Goza Sr., verified via the William Paul Goza obituary (Paul was born to Felix Dotson Goza Sr. and Dixie Williams Goza, and was preceded in death by siblings including F. D. Goza Jr.). Three children: David Goza, Gary Goza, Sharon Wheeler (2010 Ark. App. 149).
-- Johnson County Treasurer, documented **only** in 1982–83 in *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983); treasurer in 1975 is **NOT** verified.
+- Johnson County Treasurer, documented in 1982–83 in *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983) and again in 1987 (Southwest Times Record, August 18, 1987: "Goza is Johnson County Treasurer"); treasurer in 1975 is **NOT** verified.
 - He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. No judgeship was found. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
 - Burial: Oakland Memorial Cemetery, Johnson County.
 
@@ -391,8 +391,10 @@ These outcomes are the appellate court's, not a personal accomplishment. The onl
 
 Felix D. Goza Jr. was the son of Felix Dotson Goza Sr. and the father of Gary Goza, David Goza, and Sharon Wheeler (*Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149). He was **not** a judge — he held no judgeship. His first name is settled as Felix from his gravestone (Oakland Memorial Cemetery, Johnson County — military marker #735459 and shared double stone #735462, both reading "Felix D. Goza, Oct 26, 1929 – Oct 11, 1989," US Navy, Masonic emblem). The earlier "Franklin" came only from the Grand Lodge Masonic Death Records index and has no support anywhere else — do not use Franklin. What the "D" stands for is not stated on the stone.
 
+In August 1987 he was appointed Wise Master of the Western Arkansas Chapter of Rose Croix (Scottish Rite), replacing Robert Hays Willis, who had held the post 18 years. He had already been Knight Commander of the Court of Honor. The same article states "Goza is Johnson County Treasurer."
+
 - **Born:** 26 October 1929, Malvern. **Died:** October 1989 — the stones as read say 11 October; SSDI and the compiled genealogy say 15 October. Do not settle 11 vs 15 October until the stone is re-read from a photo.
-- **Johnson County Treasurer, documented 1982–83 only** (*Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95, 1983). Whether he held the office in 1975 is **not** verified.
+- **Johnson County Treasurer, documented 1982–83** (*Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95, 1983) **and again in 1987** (Southwest Times Record, August 18, 1987: "Goza is Johnson County Treasurer"). Whether he held the office in 1975 is **not** verified.
 - He is Brenda's father-in-law: that holds because Gary was Brenda's husband (family-confirmed 30 November 2026); the paper record is still outstanding. F.D. Goza Council No. 76, a York Rite council meeting at Russellville Lodge #274, 802 S. Boulder St., Russellville, carries the F.D. Goza name, but which F.D. it honours — Sr. or Jr. — is NOT established.
 - "Never left Johnson County" is a family account — and loose: he was born in Malvern, so he came to Johnson County and stayed.
 - **Burial:** Oakland Memorial Cemetery, Johnson County.
@@ -546,7 +548,7 @@ Every source, and the sheriff's number.
 - Missing Persons Map, Brenda Sue Goza — https://missingpersonsmap.com/arkansas/case/brenda-sue-goza-namus-mp73810 — record last changed 2 Oct 2026.
 - CrimeWatchers, "BRENDA GOZA: Missing from Clarksville, AR - 7 Dec 1975 - Age 21" — https://www.crimewatchers.net/threads/brenda-goza-missing-from-clarksville-ar-7-dec-1975-age-21.1618/
 - *Heirs of F.D. Goza, Jr. v. Estate of William E. Potts*, 2010 Ark. App. 149 (Gary, David Goza, Sharon Wheeler as F. D. Goza Jr.'s children).
-- *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983) (Felix D. Goza Jr. as Johnson County Treasurer, 1982–83 only).
+- *Altus-Denning Sch. Dist. v. Franklin County*, 568 F.Supp. 95 (1983) (Felix D. Goza Jr. as Johnson County Treasurer, 1982–83; also Treasurer in 1987 per Southwest Times Record, August 18, 1987).
 - Arkansas Gravestones — Felix D. Goza, military marker #735459 and shared stone #735462; Martha Ann Goza #735463; Felix Dotson Goza Sr. #418569 / #418571; Felix "Dot" Goza #1296617.
 - Websleuths thread for Brenda Goza — read live 28 Nov 2026 (forum claims only; see §06).
 - Arkansas Secretary of State, *Historical Report of the Secretary of State* (2008) — Ch. 4 (57th General Assembly), Ch. 5 (Fifteenth Chancery Circuit), Ch. 6 (Hot Spring County officials). Read 2–3 December 2026.
